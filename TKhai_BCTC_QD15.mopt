@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mopt:mopt xmlns:mopt="http://www.ibm.com/websphere/dtx/ui/me/mopt">
+  <mopt:info activeInputCardNumber="0" activeOutputCardNumber="1" currentCardNumber="1" currentMapNumber="1" version="12.0"/>
+  <mopt:composition checksum="108647133">
+    <mopt:mapinfos name="TKhai_BCTC_QD15" number="1" subMapCount="0"/>
+  </mopt:composition>
+  <mopt:debug/>
+  <mopt:runresults>
+    <mopt:results mapName="TKhai_BCTC_QD15"/>
+  </mopt:runresults>
+  <mopt:editor>
+    <mopt:expansions cardName="SheetThongTinChung" mapName="TKhai_BCTC_QD15"/>
+    <mopt:expansions cardName="input" isOutput="false" mapName="TKhai_BCTC_QD15">
+      <mopt:path>12:2636</mopt:path>
+      <mopt:path>2635:2636</mopt:path>
+      <mopt:path>2634:2635:2636</mopt:path>
+      <mopt:path>2633:2635:2636</mopt:path>
+      <mopt:path>2599:2633:2635:2636</mopt:path>
+      <mopt:path>2430:2431</mopt:path>
+      <mopt:path>2428:2430:2431</mopt:path>
+      <mopt:path>2419:2428:2430:2431</mopt:path>
+    </mopt:expansions>
+    <mopt:expansions cardName="toChucCoQTTTheoUyQuyen" mapName="TKhai_BCTC_QD15"/>
+    <mopt:expansions cardName="TPH_BCTC_DM_BO_BC_1" mapName="TKhai_BCTC_QD15"/>
+    <mopt:expansions cardName="TPH_BCTC_DM_CTBC_1" mapName="TKhai_BCTC_QD15"/>
+    <mopt:expansions cardName="TPH_BCTC_DM_LOAI_BC_1" mapName="TKhai_BCTC_QD15"/>
+    <mopt:expansions cardName="TPH_BCTC_DN_CTBC_1" mapName="TKhai_BCTC_QD15"/>
+    <mopt:expansions cardName="TPH_BCTC_DM_CTBC" mapName="TKhai_BCTC_QD15"/>
+    <mopt:expansions cardName="T2B_BCTC_SL_BO_BC_1" mapName="TKhai_BCTC_QD15"/>
+    <mopt:expansions cardName="PL_LCTTTT_ct70" mapName="TKhai_BCTC_QD15"/>
+    <mopt:expansions cardName="ct131" mapName="TKhai_BCTC_QD15"/>
+    <mopt:expansions cardName="ct132" mapName="TKhai_BCTC_QD15"/>
+    <mopt:expansions cardName="T2B_BCTC_SL_BO_BC" mapName="TKhai_BCTC_QD15"/>
+    <mopt:mapstates name=""/>
+    <mopt:mapstates name="TKhai_BCTC_QD15">
+      <mopt:cardstates index="0" name="input" number="1" output="false" side="0"/>
+      <mopt:cardstates index="0" name="ct132" number="9" output="true" side="2"/>
+      <mopt:cardstates index="1" name="ct131" number="8" output="true" side="2"/>
+      <mopt:cardstates index="2" name="PL_LCTTTT_ct70" number="192" output="true" side="2"/>
+      <mopt:cardstates index="3" name="PL_LCTTTT_ct61" number="191" output="true" side="2"/>
+      <mopt:cardstates index="4" name="PL_LCTTTT_ct60" number="190" output="true" side="2"/>
+      <mopt:cardstates index="5" name="PL_LCTTTT_ct40" number="189" output="true" side="2"/>
+      <mopt:cardstates index="6" name="PL_LCTTTT_ct36" number="188" output="true" side="2"/>
+      <mopt:cardstates index="7" name="PL_LCTTTT_ct35" number="187" output="true" side="2"/>
+      <mopt:cardstates index="8" name="PL_LCTTTT_ct34" number="186" output="true" side="2"/>
+      <mopt:cardstates index="9" name="PL_LCTTTT_ct33" number="185" output="true" side="2"/>
+      <mopt:cardstates index="10" name="PL_LCTTTT_ct32" number="184" output="true" side="2"/>
+      <mopt:cardstates index="11" name="PL_LCTTTT_ct31" number="183" output="true" side="2"/>
+      <mopt:cardstates index="12" name="PL_LCTTTT_ct30_1" number="182" output="true" side="2"/>
+      <mopt:cardstates index="13" name="PL_LCTTTT_ct30" number="181" output="true" side="2"/>
+      <mopt:cardstates index="14" name="PL_LCTTTT_ct27" number="180" output="true" side="2"/>
+      <mopt:cardstates index="15" name="PL_LCTTTT_ct26" number="179" output="true" side="2"/>
+      <mopt:cardstates index="16" name="PL_LCTTTT_ct25" number="178" output="true" side="2"/>
+      <mopt:cardstates index="17" name="PL_LCTTTT_ct24" number="177" output="true" side="2"/>
+      <mopt:cardstates index="18" name="PL_LCTTTT_ct23" number="176" output="true" side="2"/>
+      <mopt:cardstates index="19" name="PL_LCTTTT_ct22" number="175" output="true" side="2"/>
+      <mopt:cardstates index="20" name="PL_LCTTTT_ct21" number="174" output="true" side="2"/>
+      <mopt:cardstates index="21" name="PL_LCTTTT_ct20_1" number="173" output="true" side="2"/>
+      <mopt:cardstates index="22" name="PL_LCTTTT_ct20" number="172" output="true" side="2"/>
+      <mopt:cardstates index="23" name="PL_LCTTTT_ct07" number="171" output="true" side="2"/>
+      <mopt:cardstates index="24" name="PL_LCTTTT_ct06" number="170" output="true" side="2"/>
+      <mopt:cardstates index="25" name="PL_LCTTTT_ct05" number="169" output="true" side="2"/>
+      <mopt:cardstates index="26" name="PL_LCTTTT_ct04" number="168" output="true" side="2"/>
+      <mopt:cardstates index="27" name="PL_LCTTTT_ct03" number="167" output="true" side="2"/>
+      <mopt:cardstates index="28" name="PL_LCTTTT_ct02" number="166" output="true" side="2"/>
+      <mopt:cardstates index="29" name="PL_LCTTTT_ct01_1" number="165" output="true" side="2"/>
+      <mopt:cardstates index="30" name="PL_LCTTTT_ct01" number="164" output="true" side="2"/>
+      <mopt:cardstates index="31" name="PL_ct433" number="163" output="true" side="2"/>
+      <mopt:cardstates index="32" name="PL_ct432" number="162" output="true" side="2"/>
+      <mopt:cardstates index="33" name="PL_ct422" number="161" output="true" side="2"/>
+      <mopt:cardstates index="34" name="PL_ct339" number="160" output="true" side="2"/>
+      <mopt:cardstates index="35" name="PL_ct338" number="159" output="true" side="2"/>
+      <mopt:cardstates index="36" name="PL_ct323" number="158" output="true" side="2"/>
+      <mopt:cardstates index="37" name="PL_ct16" number="157" output="true" side="2"/>
+      <mopt:cardstates index="38" name="PL_ctNB6" number="156" output="true" side="2"/>
+      <mopt:cardstates index="39" name="PL_ct11" number="155" output="true" side="2"/>
+      <mopt:cardstates index="40" name="PL_ct300" number="154" output="true" side="2"/>
+      <mopt:cardstates index="41" name="ct121" number="7" output="true" side="2"/>
+      <mopt:cardstates index="42" name="ct120" number="6" output="true" side="2"/>
+      <mopt:cardstates index="43" name="ct112" number="5" output="true" side="2"/>
+      <mopt:cardstates index="44" name="ct111" number="4" output="true" side="2"/>
+      <mopt:cardstates index="45" name="ct110" number="3" output="true" side="2"/>
+      <mopt:cardstates index="46" name="ct100" number="2" output="true" side="2"/>
+      <mopt:cardstates index="47" name="T2B_BCTC_SL_BO_BC" number="1" output="true" side="2"/>
+    </mopt:mapstates>
+  </mopt:editor>
+</mopt:mopt>

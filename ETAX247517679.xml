@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><HSoThueDTu xmlns="http://kekhaithue.gdt.gov.vn/TKhaiThue" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <HSoKhaiThue id="ID_1">
+    <TTinChung>
+      <TTinDVu>
+        <maDVu>HTKK</maDVu>
+        <tenDVu>HỖ TRỢ KÊ KHAI THUẾ</tenDVu>
+        <pbanDVu>5.3.4</pbanDVu>
+        <ttinNhaCCapDVu>53BE2B94B24A6844958D11CE722A0FEB</ttinNhaCCapDVu>
+      </TTinDVu>
+      <TTinTKhaiThue>
+        <TKhaiThue>
+          <maTKhai>676</maTKhai>
+          <tenTKhai>Bộ báo cáo tài chính giữa niên độ tóm lược hợp nhất (TT200/2014/TT-BTC)</tenTKhai>
+          <moTaBMau> (Ban hành theo Thông tư số 200/2014/TT-BTC Ngày 22/12/2014 của Bộ Tài chính)</moTaBMau>
+          <pbanTKhaiXML>2.2.6</pbanTKhaiXML>
+          <loaiTKhai>C</loaiTKhai>
+          <soLan>0</soLan>
+          <KyKKhaiThue>
+            <kieuKy>Q</kieuKy>
+            <kyKKhai>1/2025</kyKKhai>
+            <kyKKhaiTuNgay>01/01/2025</kyKKhaiTuNgay>
+            <kyKKhaiDenNgay>31/03/2025</kyKKhaiDenNgay>
+            <kyKKhaiTuThang/>
+            <kyKKhaiDenThang/>
+          </KyKKhaiThue>
+          <maCQTNoiNop>70100</maCQTNoiNop>
+          <tenCQTNoiNop>Cục Thuế Thành phố Hồ Chí Minh</tenCQTNoiNop>
+          <ngayLapTKhai>2025-04-15</ngayLapTKhai>
+          <GiaHan>
+            <maLyDoGiaHan/>
+            <lyDoGiaHan/>
+          </GiaHan>
+          <nguoiKy/>
+          <ngayKy>2025-04-15</ngayKy>
+          <nganhNgheKD/>
+        </TKhaiThue>
+        <NNT>
+          <mst>0301265803</mst>
+          <tenNNT>VIỆN CÔNG NGHỆ HÓA HỌC</tenNNT>
+          <dchiNNT>Số 1A, Đường Thạnh Lộc 29, Phường Thạnh Lộc</dchiNNT>
+          <phuongXa/>
+          <maHuyenNNT>70123</maHuyenNNT>
+          <tenHuyenNNT>Quận 12</tenHuyenNNT>
+          <maTinhNNT>701</maTinhNNT>
+          <tenTinhNNT>TP Hồ Chí Minh</tenTinhNNT>
+          <dthoaiNNT>028.38222263</dthoaiNNT>
+          <faxNNT>028.38293889</faxNNT>
+          <emailNNT>pthitien@gmail.com</emailNNT>
+        </NNT>
+      </TTinTKhaiThue>
+    </TTinChung>
+    <CTieuTKhaiChinh>
+      <ThuyetMinh>
+        <ct100>
+        </ct100>
+        <ct110>
+        </ct110>
+        <ct120>
+        </ct120>
+        <ct130>
+        </ct130>
+        <ct140>
+        </ct140>
+        <ct150>
+        </ct150>
+        <ct200>
+        </ct200>
+        <ct210>
+        </ct210>
+        <ct220>
+        </ct220>
+        <ct240>
+        </ct240>
+        <ct250>
+        </ct250>
+        <ct260>
+        </ct260>
+        <ct270>
+        </ct270>
+        <ct300>
+        </ct300>
+        <ct310>
+        </ct310>
+        <ct330>
+        </ct330>
+        <ct400>
+        </ct400>
+        <ct410>
+        </ct410>
+        <ct430>
+        </ct430>
+        <ct440>
+        </ct440>
+      </ThuyetMinh>
+      <SoCuoiQuy>
+        <ct100>4047519133</ct100>
+        <ct110>4047519133</ct110>
+        <ct120>0</ct120>
+        <ct130>0</ct130>
+        <ct140>0</ct140>
+        <ct150>0</ct150>
+        <ct200>116681676586</ct200>
+        <ct210>0</ct210>
+        <ct220>116681676586</ct220>
+        <ct240>0</ct240>
+        <ct250>0</ct250>
+        <ct260>0</ct260>
+        <ct270>120729195719</ct270>
+        <ct300>3534764511</ct300>
+        <ct310>3534764511</ct310>
+        <ct330>0</ct330>
+        <ct400>117194431208</ct400>
+        <ct410>0</ct410>
+        <ct430>117194431208</ct430>
+        <ct440>120729195719</ct440>
+      </SoCuoiQuy>
+      <SoDauNam>
+        <ct100>3992583647</ct100>
+        <ct110>3544943177</ct110>
+        <ct120>0</ct120>
+        <ct130>446735824</ct130>
+        <ct140>0</ct140>
+        <ct150>904646</ct150>
+        <ct200>116681676586</ct200>
+        <ct210>0</ct210>
+        <ct220>116681676586</ct220>
+        <ct240>0</ct240>
+        <ct250>0</ct250>
+        <ct260>0</ct260>
+        <ct270>120674260233</ct270>
+        <ct300>3479829025</ct300>
+        <ct310>3479829025</ct310>
+        <ct330>0</ct330>
+        <ct400>117194431208</ct400>
+        <ct410>0</ct410>
+        <ct430>117194431208</ct430>
+        <ct440>120674260233</ct440>
+      </SoDauNam>
+      <nguoiLapBieu>
+      </nguoiLapBieu>
+      <keToanTruong>
+      </keToanTruong>
+      <ngayLap>2025-04-15</ngayLap>
+      <giamDoc>HOANG THI KIM DUNG</giamDoc>
+      <soChungChiHanhNghe>
+      </soChungChiHanhNghe>
+      <donViCCapDVuKToan>
+      </donViCCapDVuKToan>
+    </CTieuTKhaiChinh>
+    <PLuc>
+      <PL_KQHDSXKD>
+        <ThuyetMinh>
+          <ct01/>
+          <ct31/>
+          <ct50/>
+          <ct60/>
+        </ThuyetMinh>
+        <QuyNamNay>
+          <ct01>1106378347</ct01>
+          <ct31>278407</ct31>
+          <ct50>7095140</ct50>
+          <ct60>5676112</ct60>
+        </QuyNamNay>
+        <QuyNamTruoc>
+          <ct01>0</ct01>
+          <ct31>0</ct31>
+          <ct50>0</ct50>
+          <ct60>0</ct60>
+        </QuyNamTruoc>
+        <LuyKeNamNay>
+          <ct01>1106378347</ct01>
+          <ct31>278407</ct31>
+          <ct50>7095140</ct50>
+          <ct60>5676112</ct60>
+        </LuyKeNamNay>
+        <LuyKeNamTruoc>
+          <ct01>0</ct01>
+          <ct31>0</ct31>
+          <ct50>0</ct50>
+          <ct60>0</ct60>
+        </LuyKeNamTruoc>
+        <PhanKy>
+          <nguoiLapBieu/>
+          <keToanTruong/>
+          <ngayLap>2025-04-15</ngayLap>
+          <giamDoc>HOANG THI KIM DUNG</giamDoc>
+        </PhanKy>
+      </PL_KQHDSXKD>
+      <PL_LCTT>
+        <ThuyetMinh>
+          <ct20/>
+          <ct30/>
+          <ct40/>
+          <ct50/>
+          <ct60/>
+          <ct61/>
+          <ct62/>
+          <ct70/>
+        </ThuyetMinh>
+        <QuyNamNay>
+          <ct20>1106378347</ct20>
+          <ct30>0</ct30>
+          <ct40>278407</ct40>
+          <ct50>1106656754</ct50>
+          <ct60>0</ct60>
+          <ct61>0</ct61>
+          <ct62>0</ct62>
+          <ct70>1106656754</ct70>
+        </QuyNamNay>
+        <QuyNamTruoc>
+          <ct20>0</ct20>
+          <ct30>0</ct30>
+          <ct40>0</ct40>
+          <ct50>0</ct50>
+          <ct60>0</ct60>
+          <ct61>0</ct61>
+          <ct62>0</ct62>
+          <ct70>0</ct70>
+        </QuyNamTruoc>
+        <LuyKeNamNay>
+          <ct20>1106378347</ct20>
+          <ct30>0</ct30>
+          <ct40>278407</ct40>
+          <ct50>1106656754</ct50>
+          <ct60>0</ct60>
+          <ct61>0</ct61>
+          <ct62>0</ct62>
+          <ct70>1106656754</ct70>
+        </LuyKeNamNay>
+        <LuyKeNamTruoc>
+          <ct20>0</ct20>
+          <ct30>0</ct30>
+          <ct40>0</ct40>
+          <ct50>0</ct50>
+          <ct60>0</ct60>
+          <ct61>0</ct61>
+          <ct62>0</ct62>
+          <ct70>0</ct70>
+        </LuyKeNamTruoc>
+      </PL_LCTT>
+    </PLuc>
+  </HSoKhaiThue>
+<CKyDTu><ds:Signature xmlns:ds="http://www.w3.org/2000/09/xmldsig#"><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315#WithComments"/><ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/><ds:Reference URI="#ID_1"><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>2oXn/QDZgZ3bCy3h2TYJgQNKL0LaSjfc5EywUj3Z5k4=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>CcuCX2OXyCDaFQPUUnfh3LDzhX8exBd8EXW3QDSHewJX/tcseSHZH5HFgRpPCDQJzBz7OpJ6U2nH
+iWS8BcvmKRsc8/n9iJ6EyZBF+HCADP74Wtf4o4AzD1MrpPZWwiLwllAteg1KNaGsNvg3HsBFKQAg
+T43QfaMe9rqZUfifOv47VKQ63RGws5S618H7IH2RghHYs4pdJ/MWQsjrk1zlkzGAMWw6vpP3ve+3
+9XiOo4WzWSbv0NJQzKF4fvNy7JAsCecUlYh9PZtE/YwYERN53y2+FLuclChvxJ1Qja4v43jOkyCY
+zdZ2Cpf/hzcTMo/vbZ9HMxd0gWBbKfjM7F+nTQ==</ds:SignatureValue><ds:KeyInfo><ds:KeyValue><ds:RSAKeyValue><ds:Modulus>oWaimchtAxueoDZXoDvcQHTSCoVfhjZUEOrgH6UfB663AThKOaitqU3WYxqUkSrrCj2ikfl25sle
+Gg7TJ35hGuCc/TIcpA7ix1V2CJWj0Lx4PewbRKGp8Th2PYNKZhsZZ7pTi0QJTqe3Ur8tgMNP+03m
+0UyErIcDQcxihwq/wmGphKeTj+p/d3+RsfoXvbOoKQYf9oKiGZeLyPy9b6s5HsrgSK4fGCfSXGzO
+vII19njs8kzXrfvrJ8oPqhvZyGJZyirtD0tcflQ0ZtBelaWlGAqQ/ne1IhTANcCdVU1Q9/EqvrSr
+9u06HTWtkOPiGtbjLC6O9fXMWb3CKoQojwVj1Q==</ds:Modulus><ds:Exponent>AQAB</ds:Exponent></ds:RSAKeyValue></ds:KeyValue><ds:X509Data><ds:X509SubjectName>UID=MST:0301265803,CN=VIỆN CÔNG NGHỆ HÓA HỌC,L=Quận 1,ST=HỒ CHÍ MINH,C=VN</ds:X509SubjectName><ds:X509Certificate>MIIFOTCCBCGgAwIBAgIQVAEBAYxJHC+iJRIydeyhqzANBgkqhkiG9w0BAQsFADBcMQswCQYDVQQG
+EwJWTjEzMDEGA1UECgwqVklFVE5BTSBQT1NUUyBBTkQgVEVMRUNPTU1VTklDQVRJT05TIEdST1VQ
+MRgwFgYDVQQDDA9WTlBULUNBIFNIQS0yNTYwHhcNMjQwNTI3MDQxNzAwWhcNMjUwNzI4MTEwOTQ3
+WjCBgjELMAkGA1UEBhMCVk4xFzAVBgNVBAgMDkjhu5IgQ0jDjSBNSU5IMREwDwYDVQQHDAhRdeG6
+rW4gMTEnMCUGA1UEAwweVknhu4ZOIEPDlE5HIE5HSOG7hiBIw5NBIEjhu4xDMR4wHAYKCZImiZPy
+LGQBAQwOTVNUOjAzMDEyNjU4MDMwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQChZqKZ
+yG0DG56gNlegO9xAdNIKhV+GNlQQ6uAfpR8HrrcBOEo5qK2pTdZjGpSRKusKPaKR+XbmyV4aDtMn
+fmEa4Jz9MhykDuLHVXYIlaPQvHg97BtEoanxOHY9g0pmGxlnulOLRAlOp7dSvy2Aw0/7TebRTISs
+hwNBzGKHCr/CYamEp5OP6n93f5Gx+he9s6gpBh/2gqIZl4vI/L1vqzkeyuBIrh8YJ9JcbM68gjX2
+eOzyTNet++snyg+qG9nIYlnKKu0PS1x+VDRm0F6VpaUYCpD+d7UiFMA1wJ1VTVD38Sq+tKv27Tod
+Na2Q4+Ia1uMsLo719cxZvcIqhCiPBWPVAgMBAAGjggHOMIIByjB+BggrBgEFBQcBAQRyMHAwOQYI
+KwYBBQUHMAKGLWh0dHA6Ly9wdWIudm5wdC1jYS52bi9jZXJ0cy92bnB0Y2Etc2hhMjU2LmNlcjAz
+BggrBgEFBQcwAYYnaHR0cDovL29jc3Atc2hhMjU2LnZucHQtY2Eudm4vcmVzcG9uZGVyMB0GA1Ud
+DgQWBBQus/Sk1AU/IL1M33lvp847ZKyZxDAMBgNVHRMBAf8EAjAAMB8GA1UdIwQYMBaAFLZNa2vW
+pp007TI57EJUrL4yY9hxMGgGA1UdIARhMF8wXQYOKwYBBAGB7QMBAQMBAQEwSzAiBggrBgEFBQcC
+AjAWHhQATwBJAEQALQBTAFQALQAyAC4AMDAlBggrBgEFBQcCARYZaHR0cDovL3B1Yi52bnB0LWNh
+LnZuL3JwYTA/BgNVHR8EODA2MDSgMqAwhi5odHRwOi8vY3JsLXNoYTI1Ni52bnB0LWNhLnZuL3Zu
+cHRjYS1zaGEyNTYuY3JsMA4GA1UdDwEB/wQEAwIE8DAgBgNVHSUEGTAXBgorBgEEAYI3CgMMBgkq
+hkiG9y8BAQUwHQYDVR0RBBYwFIEScHRoaXRpZW5AZ21haWwuY29tMA0GCSqGSIb3DQEBCwUAA4IB
+AQA6MQWhQY6l6QGpHkDylIRBaGm1jLV+FDIrdNWe9X/BeQmaJAljHriQelL5D9nwroI+YVySi3v/
+fjEvNMsJ5D8AHrMz7sHhoRTntUYaKmOeEVyatnV1zOmOU67zqbIcesirRSmllpCHC5PRM6+5x6NM
+1zSzHAYWV3bw5Y8TqBgyJ1GVZ9Dg1KHUZgTwMOhW74px8UJ5bLeUH4r4Lbgx0HbDXdsqp36+7bSC
+ozFf+vJI9KDX5C1t+V65lji0Tw/1VZ53pFlG5aJ0/4jYLc3MJ6setZapF3cv06Im7WhnlE+P6B6s
+J8yOHe2AM6hirs+GUeovf6/Nd01TGiE2lU09oZFE</ds:X509Certificate></ds:X509Data></ds:KeyInfo></ds:Signature></CKyDTu></HSoThueDTu>

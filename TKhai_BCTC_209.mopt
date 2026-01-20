@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mopt:mopt xmlns:mopt="http://www.ibm.com/websphere/dtx/ui/me/mopt">
+  <mopt:info activeInputCardNumber="0" activeOutputCardNumber="0" currentCardNumber="0" currentMapNumber="1" version="12.0"/>
+  <mopt:composition checksum="">
+    <mopt:mapinfos name="TKhai_BCTC_TT209_nam" number="1" subMapCount="0"/>
+  </mopt:composition>
+  <mopt:debug/>
+  <mopt:runresults/>
+  <mopt:editor>
+    <mopt:mapstates name=""/>
+    <mopt:mapstates name="TKhai_BCTC_TT209_nam"/>
+  </mopt:editor>
+</mopt:mopt>

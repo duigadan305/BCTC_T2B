@@ -1,0 +1,518 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<HSoThueDTu xmlns="http://kekhaithue.gdt.gov.vn/TKhaiThue" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <HSoKhaiThue id="_NODE_TO_SIGN">
+        <TTinChung>
+            <TTinDVu>
+                <maDVu>ETAX</maDVu>
+                <tenDVu>ETAX 1.0</tenDVu>
+                <pbanDVu>1.0</pbanDVu>
+                <ttinNhaCCapDVu>ETAX_TCT</ttinNhaCCapDVu>
+            </TTinDVu>
+            <TTinTKhaiThue>
+                <TKhaiThue>
+                    <maTKhai>49</maTKhai>
+                    <tenTKhai>Báo cáo tài chính đơn vị sự nghiệp công lập (TT24)</tenTKhai>
+                    <moTaBMau/>
+                    <pbanTKhaiXML>2.2.6</pbanTKhaiXML>
+                    <loaiTKhai>C</loaiTKhai>
+                    <soLan>0</soLan>
+                    <KyKKhaiThue>
+                        <kieuKy>Y</kieuKy>
+                        <kyKKhai>2024</kyKKhai>
+                        <kyKKhaiTuNgay>01/01/2024</kyKKhaiTuNgay>
+                        <kyKKhaiDenNgay>31/12/2024</kyKKhaiDenNgay>
+                        <kyKKhaiTuThang/>
+                        <kyKKhaiDenThang/>
+                    </KyKKhaiThue>
+                    <maCQTNoiNop>70101</maCQTNoiNop>
+                    <tenCQTNoiNop>Cục Thuế TP. Hồ Chí Minh</tenCQTNoiNop>
+                    <ngayLapTKhai>20/03/2025</ngayLapTKhai>
+                    <nguoiKy/>
+                    <ngayKy>2025-03-20</ngayKy>
+                    <nganhNgheKD>Sự nghiệp Y tế</nganhNgheKD>
+                </TKhaiThue>
+                <NNT>
+                    <mst>0987654321</mst>
+                    <tenNNT>TRUNG TÂM Y TẾ QUẬN 1</tenNNT>
+                    <dchiNNT>Số 234 Đường Lê Lợi, Phường Bến Thành</dchiNNT>
+                    <phuongXa>Phường Bến Thành</phuongXa>
+                    <maHuyenNNT>70101</maHuyenNNT>
+                    <tenHuyenNNT>Quận 1</tenHuyenNNT>
+                    <maTinhNNT>701</maTinhNNT>
+                    <tenTinhNNT>Hồ Chí Minh</tenTinhNNT>
+                    <dthoaiNNT>0283456789</dthoaiNNT>
+                    <faxNNT>0283456790</faxNNT>
+                    <emailNNT>kttc@ttytq1.vn</emailNNT>
+                </NNT>
+            </TTinTKhaiThue>
+        </TTinChung>
+        <CTieuTKhaiChinh>
+            <tenCoQuanCapTren>Sở Y tế TP. Hồ Chí Minh</tenCoQuanCapTren>
+            <ThuyetMinh>
+                <ct100/>
+                <ct110/>
+                <ct120/>
+                <ct121/>
+                <ct122/>
+                <ct130/>
+                <ct131/>
+                <ct132/>
+                <ct133/>
+                <ct134/>
+                <ct135/>
+                <ct140/>
+                <ct141/>
+                <ct142/>
+                <ct150/>
+                <ct160/>
+                <ct170/>
+                <ct171/>
+                <ct172/>
+                <ct180/>
+                <ct181/>
+                <ct182/>
+                <ct183/>
+                <ct184/>
+                <ct190/>
+                <ct191/>
+                <ct192/>
+                <ct193/>
+                <ct194/>
+                <ct195/>
+                <ct196/>
+                <ct200/>
+                <ct210/>
+                <ct220/>
+                <ct230/>
+                <ct240/>
+                <ct241/>
+                <ct242/>
+                <ct243/>
+                <ct244/>
+                <ct245/>
+                <ct246/>
+                <ct247/>
+                <ct248/>
+                <ct249/>
+                <ct250/>
+                <ct251/>
+                <ct252/>
+                <ct253/>
+                <ct254/>
+                <ct260/>
+                <ct270/>
+                <ct280/>
+                <ct281/>
+                <ct282/>
+                <ct283/>
+                <ct284/>
+                <ct285/>
+                <ct300/>
+            </ThuyetMinh>
+            <SoDauNam>
+                <!-- TÀI SẢN NGẮN HẠN ĐẦU NĂM -->
+                <ct100>85000000000</ct100>
+                <ct110>12000000000</ct110>
+                <ct120>0</ct120>
+                <ct121>0</ct121>
+                <ct122>0</ct122>
+                <ct130>18000000000</ct130>
+                <ct131>5000000000</ct131>
+                <ct132>8000000000</ct132>
+                <ct133>3000000000</ct133>
+                <ct134>2200000000</ct134>
+                <ct135>-200000000</ct135>
+                <ct140>45000000000</ct140>
+                <ct141>45500000000</ct141>
+                <ct142>-500000000</ct142>
+                <ct150>10000000000</ct150>
+                
+                <!-- TÀI SẢN DÀI HẠN ĐẦU NĂM -->
+                <ct160>215000000000</ct160>
+                <ct170>0</ct170>
+                <ct171>0</ct171>
+                <ct172>0</ct172>
+                <ct180>0</ct180>
+                <ct181>0</ct181>
+                <ct182>0</ct182>
+                <ct183>0</ct183>
+                <ct184>0</ct184>
+                <ct190>200000000000</ct190>
+                <ct191>180000000000</ct191>
+                <ct192>350000000000</ct192>
+                <ct193>-170000000000</ct193>
+                <ct194>20000000000</ct194>
+                <ct195>30000000000</ct195>
+                <ct196>-10000000000</ct196>
+                <ct200>0</ct200>
+                <ct210>10000000000</ct210>
+                <ct220>5000000000</ct220>
+                
+                <!-- TỔNG TÀI SẢN ĐẦU NĂM -->
+                <ct230>300000000000</ct230>
+                
+                <!-- NỢ PHẢI TRẢ ĐẦU NĂM -->
+                <ct240>45000000000</ct240>
+                <ct241>25000000000</ct241>
+                <ct242>8000000000</ct242>
+                <ct243>0</ct243>
+                <ct244>5000000000</ct244>
+                <ct245>3000000000</ct245>
+                <ct246>2000000000</ct246>
+                <ct247>1000000000</ct247>
+                <ct248>500000000</ct248>
+                <ct249>500000000</ct249>
+                <ct250>0</ct250>
+                <ct251>0</ct251>
+                <ct252>0</ct252>
+                <ct253>0</ct253>
+                <ct254>0</ct254>
+                <ct260>0</ct260>
+                <ct270>0</ct270>
+                
+                <!-- TÀI SẢN THUẦN ĐẦU NĂM -->
+                <ct280>255000000000</ct280>
+                <ct281>200000000000</ct281>
+                <ct282>30000000000</ct282>
+                <ct283>15000000000</ct283>
+                <ct284>8000000000</ct284>
+                <ct285>2000000000</ct285>
+                
+                <!-- TỔNG NGUỒN VỐN ĐẦU NĂM -->
+                <ct300>300000000000</ct300>
+            </SoDauNam>
+            <SoCuoiNam>
+                <!-- TÀI SẢN NGẮN HẠN CUỐI NĂM -->
+                <ct100>105000000000</ct100>
+                <ct110>18000000000</ct110>
+                <ct120>0</ct120>
+                <ct121>0</ct121>
+                <ct122>0</ct122>
+                <ct130>22000000000</ct130>
+                <ct131>6000000000</ct131>
+                <ct132>10000000000</ct132>
+                <ct133>3500000000</ct133>
+                <ct134>2800000000</ct134>
+                <ct135>-300000000</ct135>
+                <ct140>55000000000</ct140>
+                <ct141>55800000000</ct141>
+                <ct142>-800000000</ct142>
+                <ct150>10000000000</ct150>
+                
+                <!-- TÀI SẢN DÀI HẠN CUỐI NĂM -->
+                <ct160>245000000000</ct160>
+                <ct170>0</ct170>
+                <ct171>0</ct171>
+                <ct172>0</ct172>
+                <ct180>0</ct180>
+                <ct181>0</ct181>
+                <ct182>0</ct182>
+                <ct183>0</ct183>
+                <ct184>0</ct184>
+                <ct190>225000000000</ct190>
+                <ct191>200000000000</ct191>
+                <ct192>395000000000</ct192>
+                <ct193>-195000000000</ct193>
+                <ct194>25000000000</ct194>
+                <ct195>35000000000</ct195>
+                <ct196>-10000000000</ct196>
+                <ct200>0</ct200>
+                <ct210>15000000000</ct210>
+                <ct220>5000000000</ct220>
+                
+                <!-- TỔNG TÀI SẢN CUỐI NĂM -->
+                <ct230>350000000000</ct230>
+                
+                <!-- NỢ PHẢI TRẢ CUỐI NĂM -->
+                <ct240>52000000000</ct240>
+                <ct241>28000000000</ct241>
+                <ct242>10000000000</ct242>
+                <ct243>0</ct243>
+                <ct244>6000000000</ct244>
+                <ct245>3500000000</ct245>
+                <ct246>2500000000</ct246>
+                <ct247>1200000000</ct247>
+                <ct248>500000000</ct248>
+                <ct249>300000000</ct249>
+                <ct250>0</ct250>
+                <ct251>0</ct251>
+                <ct252>0</ct252>
+                <ct253>0</ct253>
+                <ct254>0</ct254>
+                <ct260>0</ct260>
+                <ct270>0</ct270>
+                
+                <!-- TÀI SẢN THUẦN CUỐI NĂM -->
+                <ct280>298000000000</ct280>
+                <ct281>200000000000</ct281>
+                <ct282>65000000000</ct282>
+                <ct283>20000000000</ct283>
+                <ct284>10000000000</ct284>
+                <ct285>3000000000</ct285>
+                
+                <!-- TỔNG NGUỒN VỐN CUỐI NĂM -->
+                <ct300>350000000000</ct300>
+            </SoCuoiNam>
+            <PhanKy>
+                <nguoiLapBieu>Nguyễn Thị D</nguoiLapBieu>
+                <keToanTruong>Trần Văn E</keToanTruong>
+                <ngayLap>2025-03-20</ngayLap>
+                <thuTruongDonVi>BS. Lê Thị F</thuTruongDonVi>
+            </PhanKy>
+        </CTieuTKhaiChinh>
+        <PLuc>
+            <PL_BCKQHD>
+                <ThuyetMinh>
+                    <ct400/>
+                    <ct411/>
+                    <ct412/>
+                    <ct413/>
+                    <ct414/>
+                    <ct415/>
+                    <ct416/>
+                    <ct417/>
+                    <ct418/>
+                    <ct419/>
+                    <ct450/>
+                    <ct451/>
+                    <ct452/>
+                    <ct453/>
+                    <ct454/>
+                    <ct455/>
+                    <ct456/>
+                    <ct457/>
+                    <ct458/>
+                    <ct460/>
+                    <ct500/>
+                    <ct510/>
+                    <ct520/>
+                    <ct521/>
+                    <ct522/>
+                    <ct525/>
+                </ThuyetMinh>
+                <NamNay>
+                    <!-- DOANH THU NĂM NAY -->
+                    <ct400>280000000000</ct400>
+                    <ct411>150000000000</ct411>
+                    <ct412>5000000000</ct412>
+                    <ct413>30000000000</ct413>
+                    <ct414>2000000000</ct414>
+                    <ct415>65000000000</ct415>
+                    <ct416>25000000000</ct416>
+                    <ct417>20000000000</ct417>
+                    <ct418>5000000000</ct418>
+                    <ct419>3000000000</ct419>
+                    
+                    <!-- CHI PHÍ NĂM NAY -->
+                    <ct450>-235000000000</ct450>
+                    <ct451>-145000000000</ct451>
+                    <ct452>-60000000000</ct452>
+                    <ct453>-500000000</ct453>
+                    <ct454>-10000000000</ct454>
+                    <ct455>-2000000000</ct455>
+                    <ct456>-15000000000</ct456>
+                    <ct457>-1500000000</ct457>
+                    <ct458>-1000000000</ct458>
+                    
+                    <!-- THUẾ THU NHẬP DOANH NGHIỆP -->
+                    <ct460>-2500000000</ct460>
+                    
+                    <!-- KẾT QUẢ HOẠT ĐỘNG -->
+                    <ct500>42500000000</ct500>
+                    
+                    <!-- ĐIỀU CHỈNH -->
+                    <ct510>-500000000</ct510>
+                    
+                    <!-- THẶNG DƯ/THÂM HỤT -->
+                    <ct520>42000000000</ct520>
+                    <ct521>5000000000</ct521>
+                    <ct522>2000000000</ct522>
+                    <ct525>35000000000</ct525>
+                </NamNay>
+                <NamTruoc>
+                    <!-- DOANH THU NĂM TRƯỚC -->
+                    <ct400>250000000000</ct400>
+                    <ct411>135000000000</ct411>
+                    <ct412>4000000000</ct412>
+                    <ct413>25000000000</ct413>
+                    <ct414>1500000000</ct414>
+                    <ct415>60000000000</ct415>
+                    <ct416>22000000000</ct416>
+                    <ct417>18000000000</ct417>
+                    <ct418>4000000000</ct418>
+                    <ct419>2500000000</ct419>
+                    
+                    <!-- CHI PHÍ NĂM TRƯỚC -->
+                    <ct450>-220000000000</ct450>
+                    <ct451>-135000000000</ct451>
+                    <ct452>-55000000000</ct452>
+                    <ct453>-400000000</ct453>
+                    <ct454>-9000000000</ct454>
+                    <ct455>-1800000000</ct455>
+                    <ct456>-14000000000</ct456>
+                    <ct457>-1300000000</ct457>
+                    <ct458>-3500000000</ct458>
+                    
+                    <!-- THUẾ THU NHẬP DOANH NGHIỆP -->
+                    <ct460>-2200000000</ct460>
+                    
+                    <!-- KẾT QUẢ HOẠT ĐỘNG -->
+                    <ct500>27800000000</ct500>
+                    
+                    <!-- ĐIỀU CHỈNH -->
+                    <ct510>-300000000</ct510>
+                    
+                    <!-- THẶNG DƯ/THÂM HỤT -->
+                    <ct520>27500000000</ct520>
+                    <ct521>4000000000</ct521>
+                    <ct522>1500000000</ct522>
+                    <ct525>22000000000</ct525>
+                </NamTruoc>
+            </PL_BCKQHD>
+            <PL_LCTT>
+                <ThuyetMinh>
+                    <ct610/>
+                    <ct611/>
+                    <ct612/>
+                    <ct613/>
+                    <ct614/>
+                    <ct615/>
+                    <ct616/>
+                    <ct617/>
+                    <ct618/>
+                    <ct619/>
+                    <ct620/>
+                    <ct621/>
+                    <ct622/>
+                    <ct623/>
+                    <ct624/>
+                    <ct625/>
+                    <ct630/>
+                    <ct641/>
+                    <ct642/>
+                    <ct643/>
+                    <ct644/>
+                    <ct645/>
+                    <ct646/>
+                    <ct650/>
+                    <ct661/>
+                    <ct662/>
+                    <ct663/>
+                    <ct664/>
+                    <ct665/>
+                    <ct670/>
+                    <ct680/>
+                    <ct690/>
+                    <ct695/>
+                    <ct700/>
+                </ThuyetMinh>
+                <NamNay>
+                    <!-- CÁC KHOẢN THU NĂM NAY -->
+                    <ct610>285000000000</ct610>
+                    <ct611>152000000000</ct611>
+                    <ct612>5000000000</ct612>
+                    <ct613>32000000000</ct613>
+                    <ct614>66000000000</ct614>
+                    <ct615>26000000000</ct615>
+                    <ct616>21000000000</ct616>
+                    <ct617>5000000000</ct617>
+                    <ct618>3000000000</ct618>
+                    <ct619>1000000000</ct619>
+                    
+                    <!-- CÁC KHOẢN CHI NĂM NAY -->
+                    <ct620>-262000000000</ct620>
+                    <ct621>-120000000000</ct621>
+                    <ct622>-130000000000</ct622>
+                    <ct623>-500000000</ct623>
+                    <ct624>-3000000000</ct624>
+                    <ct625>-8500000000</ct625>
+                    
+                    <!-- LƯU CHUYỂN TIỀN HOẠT ĐỘNG CHÍNH -->
+                    <ct630>23000000000</ct630>
+                    
+                    <!-- LƯU CHUYỂN TIỀN ĐẦU TƯ -->
+                    <ct641>50000000000</ct641>
+                    <ct642>500000000</ct642>
+                    <ct643>0</ct643>
+                    <ct644>0</ct644>
+                    <ct645>-35000000000</ct645>
+                    <ct646>0</ct646>
+                    <ct650>15500000000</ct650>
+                    
+                    <!-- LƯU CHUYỂN TIỀN TÀI CHÍNH -->
+                    <ct661>0</ct661>
+                    <ct662>0</ct662>
+                    <ct663>0</ct663>
+                    <ct664>0</ct664>
+                    <ct665>-500000000</ct665>
+                    <ct670>-500000000</ct670>
+                    
+                    <!-- LƯU CHUYỂN TIỀN THUẦN TRONG KỲ -->
+                    <ct680>38000000000</ct680>
+                    
+                    <!-- TIỀN ĐẦU KỲ -->
+                    <ct690>12000000000</ct690>
+                    
+                    <!-- ẢNH HƯỞNG TỶ GIÁ -->
+                    <ct695>0</ct695>
+                    
+                    <!-- TIỀN CUỐI KỲ -->
+                    <ct700>50000000000</ct700>
+                </NamNay>
+                <NamTruoc>
+                    <!-- CÁC KHOẢN THU NĂM TRƯỚC -->
+                    <ct610>255000000000</ct610>
+                    <ct611>138000000000</ct611>
+                    <ct612>4000000000</ct612>
+                    <ct613>27000000000</ct613>
+                    <ct614>61000000000</ct614>
+                    <ct615>23000000000</ct615>
+                    <ct616>19000000000</ct616>
+                    <ct617>4000000000</ct617>
+                    <ct618>2000000000</ct618>
+                    <ct619>0</ct619>
+                    
+                    <!-- CÁC KHOẢN CHI NĂM TRƯỚC -->
+                    <ct620>-245000000000</ct620>
+                    <ct621>-110000000000</ct621>
+                    <ct622>-125000000000</ct622>
+                    <ct623>-400000000</ct623>
+                    <ct624>-2500000000</ct624>
+                    <ct625>-7100000000</ct625>
+                    
+                    <!-- LƯU CHUYỂN TIỀN HOẠT ĐỘNG CHÍNH -->
+                    <ct630>10000000000</ct630>
+                    
+                    <!-- LƯU CHUYỂN TIỀN ĐẦU TƯ -->
+                    <ct641>40000000000</ct641>
+                    <ct642>300000000</ct642>
+                    <ct643>0</ct643>
+                    <ct644>0</ct644>
+                    <ct645>-28000000000</ct645>
+                    <ct646>0</ct646>
+                    <ct650>12300000000</ct650>
+                    
+                    <!-- LƯU CHUYỂN TIỀN TÀI CHÍNH -->
+                    <ct661>0</ct661>
+                    <ct662>0</ct662>
+                    <ct663>0</ct663>
+                    <ct664>0</ct664>
+                    <ct665>-400000000</ct665>
+                    <ct670>-400000000</ct670>
+                    
+                    <!-- LƯU CHUYỂN TIỀN THUẦN TRONG KỲ -->
+                    <ct680>21900000000</ct680>
+                    
+                    <!-- TIỀN ĐẦU KỲ -->
+                    <ct690>8000000000</ct690>
+                    
+                    <!-- ẢNH HƯỞNG TỶ GIÁ -->
+                    <ct695>0</ct695>
+                    
+                    <!-- TIỀN CUỐI KỲ -->
+                    <ct700>29900000000</ct700>
+                </NamTruoc>
+            </PL_LCTT>
+        </PLuc>
+    </HSoKhaiThue>
+</HSoThueDTu>

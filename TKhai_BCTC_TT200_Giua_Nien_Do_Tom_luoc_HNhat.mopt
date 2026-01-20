@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mopt:mopt xmlns:mopt="http://www.ibm.com/websphere/dtx/ui/me/mopt">
+  <mopt:info activeInputCardNumber="0" activeOutputCardNumber="0" currentCardNumber="0" currentMapNumber="1" version="12.0"/>
+  <mopt:composition checksum="747872458">
+    <mopt:mapinfos name="TKhai_BCTC_TT200_GND_TL_HN" number="1" subMapCount="0"/>
+  </mopt:composition>
+  <mopt:debug/>
+  <mopt:runresults>
+    <mopt:results mapName="TKhai_BCTC_TT200_GND_TL_HN"/>
+  </mopt:runresults>
+  <mopt:editor>
+    <mopt:expansions cardName="ngaynop" mapName="TKhai_BCTC_TT200_GND_TL_HN"/>
+    <mopt:expansions cardName="ct100" mapName="TKhai_BCTC_TT200_GND_TL_HN"/>
+    <mopt:expansions cardName="BCTC_SL_BO_BC" mapName="TKhai_BCTC_TT200_GND_TL_HN"/>
+    <mopt:expansions cardName="input" isOutput="false" mapName="TKhai_BCTC_TT200_GND_TL_HN">
+      <mopt:path>1124:1125</mopt:path>
+      <mopt:path>1122:1124:1125</mopt:path>
+      <mopt:path>708:1122:1124:1125</mopt:path>
+      <mopt:path>707:708:1122:1124:1125</mopt:path>
+      <mopt:path>670:707:708:1122:1124:1125</mopt:path>
+      <mopt:path>709:1122:1124:1125</mopt:path>
+      <mopt:path>301:709:1122:1124:1125</mopt:path>
+      <mopt:path>774:301:709:1122:1124:1125</mopt:path>
+      <mopt:path>710:1122:1124:1125</mopt:path>
+      <mopt:path>446:710:1122:1124:1125</mopt:path>
+      <mopt:path>369:446:710:1122:1124:1125</mopt:path>
+      <mopt:path>356:369:446:710:1122:1124:1125</mopt:path>
+      <mopt:path>388:446:710:1122:1124:1125</mopt:path>
+      <mopt:path>375:388:446:710:1122:1124:1125</mopt:path>
+      <mopt:path>624:710:1122:1124:1125</mopt:path>
+      <mopt:path>553:624:710:1122:1124:1125</mopt:path>
+      <mopt:path>524:553:624:710:1122:1124:1125</mopt:path>
+      <mopt:path>718:301:709:1122:1124:1125</mopt:path>
+    </mopt:expansions>
+    <mopt:expansions cardName="ct110" mapName="TKhai_BCTC_TT200_GND_TL_HN"/>
+    <mopt:expansions cardName="ct120" mapName="TKhai_BCTC_TT200_GND_TL_HN"/>
+    <mopt:expansions cardName="ct140" mapName="TKhai_BCTC_TT200_GND_TL_HN"/>
+    <mopt:expansions cardName="ct150" mapName="TKhai_BCTC_TT200_GND_TL_HN"/>
+    <mopt:expansions cardName="ct200" mapName="TKhai_BCTC_TT200_GND_TL_HN"/>
+    <mopt:expansions cardName="ct210" mapName="TKhai_BCTC_TT200_GND_TL_HN"/>
+    <mopt:expansions cardName="ct220" mapName="TKhai_BCTC_TT200_GND_TL_HN"/>
+    <mopt:expansions cardName="ct240" mapName="TKhai_BCTC_TT200_GND_TL_HN"/>
+    <mopt:expansions cardName="ct250" mapName="TKhai_BCTC_TT200_GND_TL_HN"/>
+    <mopt:expansions cardName="ct260" mapName="TKhai_BCTC_TT200_GND_TL_HN"/>
+    <mopt:expansions cardName="ct270" mapName="TKhai_BCTC_TT200_GND_TL_HN"/>
+    <mopt:expansions cardName="ctNV" mapName="TKhai_BCTC_TT200_GND_TL_HN"/>
+    <mopt:expansions cardName="ct310" mapName="TKhai_BCTC_TT200_GND_TL_HN"/>
+    <mopt:expansions cardName="ct410" mapName="TKhai_BCTC_TT200_GND_TL_HN"/>
+    <mopt:expansions cardName="ct130" mapName="TKhai_BCTC_TT200_GND_TL_HN"/>
+    <mopt:expansions cardName="ct330" mapName="TKhai_BCTC_TT200_GND_TL_HN"/>
+    <mopt:expansions cardName="ct430" mapName="TKhai_BCTC_TT200_GND_TL_HN"/>
+    <mopt:expansions cardName="ct440" mapName="TKhai_BCTC_TT200_GND_TL_HN"/>
+    <mopt:expansions cardName="ct2_01" mapName="TKhai_BCTC_TT200_GND_TL_HN"/>
+    <mopt:expansions cardName="ct300" mapName="TKhai_BCTC_TT200_GND_TL_HN"/>
+    <mopt:expansions cardName="ct300" mapName="TKhai_BCTC_TT200_GND_TL_HN"/>
+    <mopt:expansions cardName="ct400" mapName="TKhai_BCTC_TT200_GND_TL_HN"/>
+    <mopt:expansions cardName="ct400_1" mapName="TKhai_BCTC_TT200_GND_TL_HN"/>
+    <mopt:expansions cardName="ct2_31" mapName="TKhai_BCTC_TT200_GND_TL_HN"/>
+    <mopt:expansions cardName="ct2_50" mapName="TKhai_BCTC_TT200_GND_TL_HN"/>
+    <mopt:expansions cardName="ct2_60" mapName="TKhai_BCTC_TT200_GND_TL_HN"/>
+    <mopt:expansions cardName="ct3_20" mapName="TKhai_BCTC_TT200_GND_TL_HN"/>
+    <mopt:expansions cardName="ct3_30" mapName="TKhai_BCTC_TT200_GND_TL_HN"/>
+    <mopt:expansions cardName="ct3_40" mapName="TKhai_BCTC_TT200_GND_TL_HN"/>
+    <mopt:expansions cardName="ct3_50" mapName="TKhai_BCTC_TT200_GND_TL_HN"/>
+    <mopt:expansions cardName="ct3_60" mapName="TKhai_BCTC_TT200_GND_TL_HN"/>
+    <mopt:expansions cardName="ct3_61" mapName="TKhai_BCTC_TT200_GND_TL_HN"/>
+    <mopt:expansions cardName="ct3_62" mapName="TKhai_BCTC_TT200_GND_TL_HN"/>
+    <mopt:expansions cardName="ct3_70" mapName="TKhai_BCTC_TT200_GND_TL_HN"/>
+    <mopt:expansions cardName="ct110" mapName="NewMap1"/>
+    <mopt:expansions cardName="ct120" mapName="NewMap1"/>
+    <mopt:expansions cardName="input" isOutput="false" mapName="NewMap1">
+      <mopt:path>1124:1125</mopt:path>
+      <mopt:path>1122:1124:1125</mopt:path>
+      <mopt:path>709:1122:1124:1125</mopt:path>
+      <mopt:path>300:709:1122:1124:1125</mopt:path>
+      <mopt:path>231:300:709:1122:1124:1125</mopt:path>
+    </mopt:expansions>
+    <mopt:expansions cardName="ct140" mapName="NewMap1"/>
+    <mopt:expansions cardName="ct150" mapName="NewMap1"/>
+    <mopt:expansions cardName="ct200" mapName="NewMap1"/>
+    <mopt:expansions cardName="ct210" mapName="NewMap1"/>
+    <mopt:expansions cardName="ct220" mapName="NewMap1"/>
+    <mopt:expansions cardName="ct240" mapName="NewMap1"/>
+    <mopt:expansions cardName="ct250" mapName="NewMap1"/>
+    <mopt:expansions cardName="ct260" mapName="NewMap1"/>
+    <mopt:expansions cardName="ct270" mapName="NewMap1"/>
+    <mopt:mapstates name="TKhai_BCTC_TT24_Nam">
+      <mopt:cardstates index="0" name="ngaynop" number="5" output="false" side="0"/>
+      <mopt:cardstates index="0" name="ct100" number="2" output="true" side="2"/>
+      <mopt:cardstates index="1" name="BCTC_SL_BO_BC" number="1" output="true" side="2"/>
+    </mopt:mapstates>
+    <mopt:mapstates name="TKhai_BCTC_TT200_GND_TL_HN">
+      <mopt:cardstates index="0" name="input" number="1" output="false" side="0"/>
+      <mopt:cardstates index="0" name="ct100" number="1" output="true" side="2"/>
+      <mopt:cardstates index="1" name="ct110" number="2" output="true" side="2"/>
+      <mopt:cardstates index="2" name="ct120" number="3" output="true" side="2"/>
+      <mopt:cardstates index="3" name="ct140" number="4" output="true" side="2"/>
+      <mopt:cardstates index="4" name="ct150" number="5" output="true" side="2"/>
+      <mopt:cardstates index="5" name="ct200" number="6" output="true" side="2"/>
+      <mopt:cardstates index="6" name="ct210" number="7" output="true" side="2"/>
+      <mopt:cardstates index="7" name="ct220" number="8" output="true" side="2"/>
+      <mopt:cardstates index="8" name="ct240" number="9" output="true" side="2"/>
+      <mopt:cardstates index="9" name="ct250" number="10" output="true" side="2"/>
+      <mopt:cardstates index="10" name="ct260" number="11" output="true" side="2"/>
+      <mopt:cardstates index="11" name="ct270" number="12" output="true" side="2"/>
+      <mopt:cardstates index="12" name="ctNV" number="13" output="true" side="2"/>
+      <mopt:cardstates index="13" name="ct310" number="14" output="true" side="2"/>
+      <mopt:cardstates index="14" name="ct410" number="15" output="true" side="2"/>
+      <mopt:cardstates index="15" name="ct130" number="16" output="true" side="2"/>
+      <mopt:cardstates index="16" name="ct330" number="17" output="true" side="2"/>
+      <mopt:cardstates index="17" name="ct430" number="18" output="true" side="2"/>
+      <mopt:cardstates index="18" name="ct440" number="19" output="true" side="2"/>
+      <mopt:cardstates index="19" name="ct2_01" number="20" output="true" side="2"/>
+      <mopt:cardstates index="20" name="ct300" number="21" output="true" side="2"/>
+      <mopt:cardstates index="21" name="ct400" number="22" output="true" side="2"/>
+      <mopt:cardstates index="22" name="ct2_31" number="23" output="true" side="2"/>
+      <mopt:cardstates index="23" name="ct2_50" number="24" output="true" side="2"/>
+      <mopt:cardstates index="24" name="ct2_60" number="25" output="true" side="2"/>
+      <mopt:cardstates index="25" name="ct3_20" number="26" output="true" side="2"/>
+      <mopt:cardstates index="26" name="ct3_30" number="27" output="true" side="2"/>
+      <mopt:cardstates index="27" name="ct3_40" number="28" output="true" side="2"/>
+      <mopt:cardstates index="28" name="ct3_50" number="29" output="true" side="2"/>
+      <mopt:cardstates index="29" name="ct3_60" number="30" output="true" side="2"/>
+      <mopt:cardstates index="30" name="ct3_61" number="31" output="true" side="2"/>
+      <mopt:cardstates index="31" name="ct3_62" number="32" output="true" side="2"/>
+      <mopt:cardstates index="32" name="ct3_70" number="33" output="true" side="2"/>
+      <mopt:cardstates index="33" name="BCTC_SL_BO_BC" number="34" output="true" side="2"/>
+    </mopt:mapstates>
+    <mopt:mapstates name="NewMap1">
+      <mopt:cardstates index="0" name="input" number="1" output="false" side="0"/>
+      <mopt:cardstates index="0" name="ct270" number="11" output="true" side="2"/>
+      <mopt:cardstates index="1" name="ct260" number="10" output="true" side="2"/>
+      <mopt:cardstates index="2" name="ct250" number="9" output="true" side="2"/>
+      <mopt:cardstates index="3" name="ct240" number="8" output="true" side="2"/>
+      <mopt:cardstates index="4" name="ct220" number="7" output="true" side="2"/>
+      <mopt:cardstates index="5" name="ct210" number="6" output="true" side="2"/>
+      <mopt:cardstates index="6" name="ct200" number="5" output="true" side="2"/>
+      <mopt:cardstates index="7" name="ct150" number="4" output="true" side="2"/>
+      <mopt:cardstates index="8" name="ct140" number="3" output="true" side="2"/>
+      <mopt:cardstates index="9" name="ct120" number="2" output="true" side="2"/>
+      <mopt:cardstates index="10" name="ct110" number="1" output="true" side="2"/>
+    </mopt:mapstates>
+  </mopt:editor>
+</mopt:mopt>

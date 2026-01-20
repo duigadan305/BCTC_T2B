@@ -1,0 +1,483 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HSoThueDTu xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://kekhaithue.gdt.gov.vn/TKhaiThue">
+  <HSoKhaiThue id="ID1">
+    <TTinChung>
+      <TTinDVu>
+        <maDVu>HTKK</maDVu>
+        <tenDVu>HỖ TRỢ KÊ KHAI THUẾ</tenDVu>
+        <pbanDVu>5.5.0</pbanDVu>
+        <ttinNhaCCapDVu>DB32A068CDC87D8569EED554940EFF0D</ttinNhaCCapDVu>
+      </TTinDVu>
+      <TTinTKhaiThue>
+        <TKhaiThue>
+          <maTKhai>1249</maTKhai>
+          <tenTKhai>Bộ báo cáo tài chính năm (TT24/2024/TT-BTC)</tenTKhai>
+          <moTaBMau>(Kèm theo Thông tư số 24/2024/TT-BTC ngày 17/4/2024 của Bộ trưởng Bộ Tài chính)</moTaBMau>
+          <pbanTKhaiXML>2.9.0</pbanTKhaiXML>
+          <loaiTKhai>C</loaiTKhai>
+          <soLan>0</soLan>
+          <KyKKhaiThue>
+            <kieuKy>Y</kieuKy>
+            <kyKKhai>2024</kyKKhai>
+            <kyKKhaiTuNgay>01/01/2024</kyKKhaiTuNgay>
+            <kyKKhaiDenNgay>31/12/2024</kyKKhaiDenNgay>
+            <kyKKhaiTuThang />
+            <kyKKhaiDenThang />
+          </KyKKhaiThue>
+          <maCQTNoiNop>10309</maCQTNoiNop>
+          <tenCQTNoiNop>Thuế cơ sở 6 Thành phố Hải Phòng</tenCQTNoiNop>
+          <ngayLapTKhai>2025-12-18</ngayLapTKhai>
+          <GiaHan>
+            <maLyDoGiaHan />
+            <lyDoGiaHan />
+          </GiaHan>
+          <nguoiKy />
+          <ngayKy>2025-12-18</ngayKy>
+          <nganhNgheKD />
+        </TKhaiThue>
+        <NNT>
+          <mst>0100100417</mst>
+          <tenNNT>Công ty TNHH A</tenNNT>
+          <dchiNNT>68 68 ABC</dchiNNT>
+          <phuongXa />
+          <maHuyenNNT />
+          <tenHuyenNNT />
+          <maTinhNNT>103</maTinhNNT>
+          <tenTinhNNT>Thành phố Hải Phòng</tenTinhNNT>
+          <dthoaiNNT>1234567890</dthoaiNNT>
+          <faxNNT>123ABC</faxNNT>
+          <emailNNT>MAI@gmail.com</emailNNT>
+        </NNT>
+        <DLyThue>
+          <mstDLyThue>3502323521</mstDLyThue>
+          <tenDLyThue>ABC</tenDLyThue>
+          <dchiDLyThue>99</dchiDLyThue>
+          <maHuyenDLyThue />
+          <tenHuyenDLyThue />
+          <maTinhDLyThue>101</maTinhDLyThue>
+          <tenTinhDLyThue>Thành phố Hà Nội</tenTinhDLyThue>
+          <dthoaiDLyThue />
+          <faxDLyThue />
+          <emailDLyThue />
+          <soHDongDLyThue>123</soHDongDLyThue>
+          <ngayKyHDDLyThue>2021-01-01</ngayKyHDDLyThue>
+          <NVienDLy>
+            <tenNVienDLyThue>Nguyen van A</tenNVienDLyThue>
+            <cchiHNghe>12345</cchiHNghe>
+          </NVienDLy>
+        </DLyThue>
+      </TTinTKhaiThue>
+    </TTinChung>
+    <CTieuTKhaiChinh>
+      <tenCoQuanCapTren />
+      <ThuyetMinh>
+        <ct100 />
+        <ct110 />
+        <ct120 />
+        <ct121 />
+        <ct122 />
+        <ct130 />
+        <ct131 />
+        <ct132 />
+        <ct133 />
+        <ct134 />
+        <ct135 />
+        <ct140 />
+        <ct141 />
+        <ct142 />
+        <ct150 />
+        <ct160 />
+        <ct170 />
+        <ct171 />
+        <ct172 />
+        <ct180 />
+        <ct181 />
+        <ct182 />
+        <ct183 />
+        <ct184 />
+        <ct190 />
+        <ct191 />
+        <ct192 />
+        <ct193 />
+        <ct194 />
+        <ct195 />
+        <ct196 />
+        <ct200 />
+        <ct201 />
+        <ct202 />
+        <ct203 />
+        <ct204 />
+        <ct205 />
+        <ct206 />
+        <ct210 />
+        <ct211 />
+        <ct212 />
+        <ct213 />
+        <ct220 />
+        <ct230 />
+        <ct240 />
+        <ct250 />
+        <ct251 />
+        <ct252 />
+        <ct253 />
+        <ct254 />
+        <ct255 />
+        <ct256 />
+        <ct257 />
+        <ct260 />
+        <ct261 />
+        <ct262 />
+        <ct263 />
+        <ct264 />
+        <ct265 />
+        <ct280 />
+        <ct281 />
+        <ct282 />
+        <ct283 />
+        <ct284 />
+        <ct285 />
+        <ct300 />
+      </ThuyetMinh>
+      <SoCuoiNam>
+        <ct100>0</ct100>
+        <ct110>0</ct110>
+        <ct120>0</ct120>
+        <ct121>0</ct121>
+        <ct122>0</ct122>
+        <ct130>0</ct130>
+        <ct131>0</ct131>
+        <ct132>0</ct132>
+        <ct133>0</ct133>
+        <ct134>0</ct134>
+        <ct135>0</ct135>
+        <ct140>0</ct140>
+        <ct141>0</ct141>
+        <ct142>0</ct142>
+        <ct150>0</ct150>
+        <ct160>100</ct160>
+        <ct170>0</ct170>
+        <ct171>0</ct171>
+        <ct172>0</ct172>
+        <ct180>0</ct180>
+        <ct181>0</ct181>
+        <ct182>0</ct182>
+        <ct183>0</ct183>
+        <ct184>0</ct184>
+        <ct190>0</ct190>
+        <ct191>0</ct191>
+        <ct192>0</ct192>
+        <ct193>0</ct193>
+        <ct194>0</ct194>
+        <ct195>0</ct195>
+        <ct196>0</ct196>
+        <ct200>0</ct200>
+        <ct201>0</ct201>
+        <ct202>0</ct202>
+        <ct203>0</ct203>
+        <ct204>0</ct204>
+        <ct205>0</ct205>
+        <ct206>0</ct206>
+        <ct210>0</ct210>
+        <ct211>0</ct211>
+        <ct212>0</ct212>
+        <ct213>0</ct213>
+        <ct220>100</ct220>
+        <ct230>100</ct230>
+        <ct240>100</ct240>
+        <ct250>100</ct250>
+        <ct251>100</ct251>
+        <ct252>0</ct252>
+        <ct253>0</ct253>
+        <ct254>0</ct254>
+        <ct255>0</ct255>
+        <ct256>0</ct256>
+        <ct257>0</ct257>
+        <ct260>0</ct260>
+        <ct261>0</ct261>
+        <ct262>0</ct262>
+        <ct263>0</ct263>
+        <ct264>0</ct264>
+        <ct265>0</ct265>
+        <ct280>0</ct280>
+        <ct281>0</ct281>
+        <ct282>0</ct282>
+        <ct283>0</ct283>
+        <ct284>0</ct284>
+        <ct285>0</ct285>
+        <ct300>100</ct300>
+      </SoCuoiNam>
+      <SoDauNam>
+        <ct100>0</ct100>
+        <ct110>0</ct110>
+        <ct120>0</ct120>
+        <ct121>0</ct121>
+        <ct122>0</ct122>
+        <ct130>0</ct130>
+        <ct131>0</ct131>
+        <ct132>0</ct132>
+        <ct133>0</ct133>
+        <ct134>0</ct134>
+        <ct135>0</ct135>
+        <ct140>0</ct140>
+        <ct141>0</ct141>
+        <ct142>0</ct142>
+        <ct150>0</ct150>
+        <ct160>100</ct160>
+        <ct170>0</ct170>
+        <ct171>0</ct171>
+        <ct172>0</ct172>
+        <ct180>0</ct180>
+        <ct181>0</ct181>
+        <ct182>0</ct182>
+        <ct183>0</ct183>
+        <ct184>0</ct184>
+        <ct190>0</ct190>
+        <ct191>0</ct191>
+        <ct192>0</ct192>
+        <ct193>0</ct193>
+        <ct194>0</ct194>
+        <ct195>0</ct195>
+        <ct196>0</ct196>
+        <ct200>0</ct200>
+        <ct201>0</ct201>
+        <ct202>0</ct202>
+        <ct203>0</ct203>
+        <ct204>0</ct204>
+        <ct205>0</ct205>
+        <ct206>0</ct206>
+        <ct210>0</ct210>
+        <ct211>0</ct211>
+        <ct212>0</ct212>
+        <ct213>0</ct213>
+        <ct220>100</ct220>
+        <ct230>100</ct230>
+        <ct240>100</ct240>
+        <ct250>100</ct250>
+        <ct251>100</ct251>
+        <ct252>0</ct252>
+        <ct253>0</ct253>
+        <ct254>0</ct254>
+        <ct255>0</ct255>
+        <ct256>0</ct256>
+        <ct257>0</ct257>
+        <ct260>0</ct260>
+        <ct261>0</ct261>
+        <ct262>0</ct262>
+        <ct263>0</ct263>
+        <ct264>0</ct264>
+        <ct265>0</ct265>
+        <ct280>0</ct280>
+        <ct281>0</ct281>
+        <ct282>0</ct282>
+        <ct283>0</ct283>
+        <ct284>0</ct284>
+        <ct285>0</ct285>
+        <ct300>100</ct300>
+      </SoDauNam>
+      <PhanKy>
+        <nguoiLapBieu />
+        <keToanTruong />
+        <ngayLap xsi:nil="true" />
+        <thuTruongDonVi>18/12/2025</thuTruongDonVi>
+      </PhanKy>
+    </CTieuTKhaiChinh>
+    <PLuc>
+      <PL_BCKQHD>
+        <ThuyetMinh>
+          <ct400 />
+          <ct411 />
+          <ct412 />
+          <ct413 />
+          <ct414 />
+          <ct415 />
+          <ct416 />
+          <ct417 />
+          <ct418 />
+          <ct419 />
+          <ct450 />
+          <ct451 />
+          <ct452 />
+          <ct453 />
+          <ct454 />
+          <ct455 />
+          <ct456 />
+          <ct457 />
+          <ct458 />
+          <ct460 />
+          <ct500 />
+          <ct510 />
+          <ct520 />
+          <ct521 />
+          <ct522 />
+          <ct525 />
+        </ThuyetMinh>
+        <NamNay>
+          <ct400>300</ct400>
+          <ct411>100</ct411>
+          <ct412>200</ct412>
+          <ct413>0</ct413>
+          <ct414>0</ct414>
+          <ct415>0</ct415>
+          <ct416>0</ct416>
+          <ct417>0</ct417>
+          <ct418>0</ct418>
+          <ct419>0</ct419>
+          <ct450>0</ct450>
+          <ct451>0</ct451>
+          <ct452>0</ct452>
+          <ct453>0</ct453>
+          <ct454>0</ct454>
+          <ct455>0</ct455>
+          <ct456>0</ct456>
+          <ct457>0</ct457>
+          <ct458>0</ct458>
+          <ct460>0</ct460>
+          <ct500>300</ct500>
+          <ct510>0</ct510>
+          <ct520>300</ct520>
+          <ct521>0</ct521>
+          <ct522>0</ct522>
+          <ct525>300</ct525>
+        </NamNay>
+        <NamTruoc>
+          <ct400>300</ct400>
+          <ct411>100</ct411>
+          <ct412>200</ct412>
+          <ct413>0</ct413>
+          <ct414>0</ct414>
+          <ct415>0</ct415>
+          <ct416>0</ct416>
+          <ct417>0</ct417>
+          <ct418>0</ct418>
+          <ct419>0</ct419>
+          <ct450>0</ct450>
+          <ct451>0</ct451>
+          <ct452>0</ct452>
+          <ct453>0</ct453>
+          <ct454>0</ct454>
+          <ct455>0</ct455>
+          <ct456>0</ct456>
+          <ct457>0</ct457>
+          <ct458>0</ct458>
+          <ct460>0</ct460>
+          <ct500>300</ct500>
+          <ct510>0</ct510>
+          <ct520>300</ct520>
+          <ct521>0</ct521>
+          <ct522>0</ct522>
+          <ct525>300</ct525>
+        </NamTruoc>
+      </PL_BCKQHD>
+      <PL_LCTT>
+        <ThuyetMinh>
+          <ct610 />
+          <ct611 />
+          <ct612 />
+          <ct613 />
+          <ct614 />
+          <ct615 />
+          <ct616 />
+          <ct617 />
+          <ct618 />
+          <ct619 />
+          <ct620 />
+          <ct621 />
+          <ct622 />
+          <ct623 />
+          <ct624 />
+          <ct625 />
+          <ct630 />
+          <ct641 />
+          <ct642 />
+          <ct643 />
+          <ct644 />
+          <ct645 />
+          <ct646 />
+          <ct650 />
+          <ct661 />
+          <ct662 />
+          <ct663 />
+          <ct664 />
+          <ct665 />
+          <ct670 />
+          <ct680 />
+          <ct690 />
+          <ct695 />
+          <ct700 />
+        </ThuyetMinh>
+        <NamNay>
+          <ct610>1000</ct610>
+          <ct611>1000</ct611>
+          <ct612>0</ct612>
+          <ct613>0</ct613>
+          <ct614>0</ct614>
+          <ct615>0</ct615>
+          <ct616>0</ct616>
+          <ct617>0</ct617>
+          <ct618>0</ct618>
+          <ct619>0</ct619>
+          <ct620>0</ct620>
+          <ct621>0</ct621>
+          <ct622>0</ct622>
+          <ct623>0</ct623>
+          <ct624>0</ct624>
+          <ct625>0</ct625>
+          <ct630>1000</ct630>
+          <ct641>0</ct641>
+          <ct642>0</ct642>
+          <ct643>0</ct643>
+          <ct644>0</ct644>
+          <ct645>0</ct645>
+          <ct646>0</ct646>
+          <ct650>0</ct650>
+          <ct661>0</ct661>
+          <ct662>0</ct662>
+          <ct663>0</ct663>
+          <ct664>0</ct664>
+          <ct665>0</ct665>
+          <ct670>0</ct670>
+          <ct680>1000</ct680>
+          <ct690>0</ct690>
+          <ct695>0</ct695>
+          <ct700>1000</ct700>
+        </NamNay>
+        <NamTruoc>
+          <ct610>1000</ct610>
+          <ct611>1000</ct611>
+          <ct612>0</ct612>
+          <ct613>0</ct613>
+          <ct614>0</ct614>
+          <ct615>0</ct615>
+          <ct616>0</ct616>
+          <ct617>0</ct617>
+          <ct618>0</ct618>
+          <ct619>0</ct619>
+          <ct620>0</ct620>
+          <ct621>0</ct621>
+          <ct622>0</ct622>
+          <ct623>0</ct623>
+          <ct624>0</ct624>
+          <ct625>0</ct625>
+          <ct630>1000</ct630>
+          <ct641>0</ct641>
+          <ct642>0</ct642>
+          <ct643>0</ct643>
+          <ct644>0</ct644>
+          <ct645>0</ct645>
+          <ct646>0</ct646>
+          <ct650>0</ct650>
+          <ct661>0</ct661>
+          <ct662>0</ct662>
+          <ct663>0</ct663>
+          <ct664>0</ct664>
+          <ct665>0</ct665>
+          <ct670>0</ct670>
+          <ct680>1000</ct680>
+          <ct690>0</ct690>
+          <ct695>0</ct695>
+          <ct700>1000</ct700>
+        </NamTruoc>
+      </PL_LCTT>
+    </PLuc>
+  </HSoKhaiThue>
+</HSoThueDTu>

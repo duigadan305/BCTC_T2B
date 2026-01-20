@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mopt:mopt xmlns:mopt="http://www.ibm.com/websphere/dtx/ui/me/mopt">
+  <mopt:info activeInputCardNumber="0" activeOutputCardNumber="0" currentCardNumber="0" currentMapNumber="1" version="12.0"/>
+  <mopt:composition checksum="">
+    <mopt:mapinfos name="TKhai_BCTC_QD95" number="1" subMapCount="0"/>
+  </mopt:composition>
+  <mopt:debug/>
+  <mopt:runresults/>
+  <mopt:editor>
+    <mopt:expansions cardName="SheetThongTinChung" mapName="TKhai_BCTC_QD95"/>
+    <mopt:mapstates name=""/>
+    <mopt:mapstates name="TKhai_BCTC_QD95">
+      <mopt:cardstates index="0" name="SheetThongTinChung" number="1" output="false" side="0"/>
+    </mopt:mapstates>
+  </mopt:editor>
+</mopt:mopt>

@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MDQ>
+	<VERSION>008</VERSION>
+	<DATABASE name="OdsDB">
+		<TYPE>ODBC</TYPE>
+		<PLATFORM>WINDOWS</PLATFORM>
+		<QUALIFIEDNAMES>true</QUALIFIEDNAMES>
+		<SURROUNDCHARS></SURROUNDCHARS>
+		<DESIGNSOURCE>ODBCsfg</DESIGNSOURCE>
+		<EXECUTIONSOURCE>ODBCsfg</EXECUTIONSOURCE>
+		<USER>sfg_user</USER>
+		<PASSWORD.encrypted>$Bz~L)|J,&amp;K</PASSWORD.encrypted>
+		<TABLE name="T2B_DVI_VANCHUYEN_TTIN_CTIET">
+			<TYPETREE>
+				<TREE>D:\\Work\\Workspace\\Itx_10_1_2\\SFGExcelToDB\\VanChuyen\\OutCard_ChiTiet.mtt</TREE>
+				<DATE>Mon Apr 14 15:40:13 2025</DATE>
+			</TYPETREE>
+		</TABLE>
+		<TABLE name="SFG_DMUC_TKHAI">
+			<TYPETREE>
+				<TREE>C:\\IBM\\TransformationExtender_10.1.2\\Database_QueryFile1.mtt</TREE>
+				<DATE>Mon Apr 14 15:30:02 2025</DATE>
+			</TYPETREE>
+		</TABLE>
+		<TABLE name="SFG_DMUC_TTHAI">
+			<TYPETREE>
+				<TREE>C:\\IBM\\TransformationExtender_10.1.2\\Database_QueryFile1.mtt</TREE>
+				<DATE>Mon Apr 14 15:30:02 2025</DATE>
+			</TYPETREE>
+		</TABLE>
+		<TABLE name="SFG_DSACH_TKHAI">
+			<TYPETREE>
+				<TREE>D:\\Work\\Workspace\\Itx_10_1_2\\SFGExcelToDB\\VanChuyen\\tbl_dsach_tkhai.mtt</TREE>
+				<DATE>Mon Apr 14 15:43:08 2025</DATE>
+			</TYPETREE>
+		</TABLE>
+		<TABLE name="SFG_DSACH_TKHAI_CONTENT">
+			<TYPETREE>
+				<TREE>C:\\IBM\\TransformationExtender_10.1.2\\Database_QueryFile1.mtt</TREE>
+				<DATE>Mon Apr 14 15:30:02 2025</DATE>
+			</TYPETREE>
+		</TABLE>
+		<TABLE name="T2B_BANGTHONGTINCHITIET">
+			<TYPETREE>
+				<TREE>C:\\IBM\\TransformationExtender_10.1.2\\Database_QueryFile1.mtt</TREE>
+				<DATE>Mon Apr 14 15:30:02 2025</DATE>
+			</TYPETREE>
+		</TABLE>
+		<TABLE name="T2B_CHITIEU_TKHAICHINH">
+			<TYPETREE>
+				<TREE>C:\\IBM\\TransformationExtender_10.1.2\\Database_QueryFile1.mtt</TREE>
+				<DATE>Mon Apr 14 15:30:02 2025</DATE>
+			</TYPETREE>
+		</TABLE>
+		<TABLE name="T2B_DOCINFO_TCM">
+			<TYPETREE>
+				<TREE>D:\\Work\\Workspace\\Itx_10_1_2\\SFGExcelToDB\\DocInfoTCM.mtt</TREE>
+				<DATE>Mon Apr 14 15:48:45 2025</DATE>
+			</TYPETREE>
+		</TABLE>
+		<TABLE name="T2B_LOG_API_TCM">
+			<TYPETREE>
+				<TREE>D:\\Work\\Workspace\\Itx_10_1_2\\SFGExcelToDB\\DocInfoTCM.mtt</TREE>
+				<DATE>Mon Apr 14 15:42:23 2025</DATE>
+			</TYPETREE>
+		</TABLE>
+		<TABLE name="T2B_PHULUC_01">
+			<TYPETREE>
+				<TREE>C:\\IBM\\TransformationExtender_10.1.2\\Database_QueryFile1.mtt</TREE>
+				<DATE>Mon Apr 14 15:30:02 2025</DATE>
+			</TYPETREE>
+		</TABLE>
+		<TABLE name="T2B_PHULUC_02">
+			<TYPETREE>
+				<TREE>C:\\IBM\\TransformationExtender_10.1.2\\Database_QueryFile1.mtt</TREE>
+				<DATE>Mon Apr 14 15:30:02 2025</DATE>
+			</TYPETREE>
+		</TABLE>
+		<TABLE name="T2B_PHULUC_03">
+			<TYPETREE>
+				<TREE>C:\\IBM\\TransformationExtender_10.1.2\\Database_QueryFile1.mtt</TREE>
+				<DATE>Mon Apr 14 15:30:02 2025</DATE>
+			</TYPETREE>
+		</TABLE>
+		<TABLE name="T2B_PROCESS_FILE">
+			<TYPETREE>
+				<TREE>C:\\IBM\\TransformationExtender_10.1.2\\Database_QueryFile1.mtt</TREE>
+				<DATE>Mon Apr 14 15:30:02 2025</DATE>
+			</TYPETREE>
+		</TABLE>
+		<TABLE name="T2B_THONGTINCHUNG">
+			<TYPETREE>
+				<TREE>C:\\IBM\\TransformationExtender_10.1.2\\Database_QueryFile1.mtt</TREE>
+				<DATE>Mon Apr 14 15:30:02 2025</DATE>
+			</TYPETREE>
+		</TABLE>
+		<TABLE name="TBL_01CCTT_TMDT">
+			<TYPETREE>
+				<TREE>C:\\IBM\\TransformationExtender_10.1.2\\Database_QueryFile1.mtt</TREE>
+				<DATE>Mon Apr 14 15:30:02 2025</DATE>
+			</TYPETREE>
+		</TABLE>
+	</DATABASE>
+	<DATABASE name="sfgdb">
+		<TYPE>ODBC</TYPE>
+		<PLATFORM>WINDOWS</PLATFORM>
+		<QUALIFIEDNAMES>true</QUALIFIEDNAMES>
+		<SURROUNDCHARS></SURROUNDCHARS>
+		<DESIGNSOURCE>ODBCsfg</DESIGNSOURCE>
+		<EXECUTIONSOURCE>ODBCsfg</EXECUTIONSOURCE>
+		<USER>stg</USER>
+		<PASSWORD.encrypted>$Bz~L)|J,&amp;K</PASSWORD.encrypted>
+		<TABLE name="T2B_BCTC_SL_BO_BC">
+			<TYPETREE>
+				<TREE>E:\\IBM\\ITX\\workspace2\\BCTC\\T2B_BCTC_SL_BO_BC.mtt</TREE>
+				<DATE>Wed Dec  3 10:43:00 2025</DATE>
+			</TYPETREE>
+		</TABLE>
+		<TABLE name="T2B_BCTC_SL_CTBC">
+			<TYPETREE>
+				<TREE>E:\\IBM\\ITX\\workspace2\\BCTC\\T2B_BCTC_SL_CTBC.mtt</TREE>
+				<DATE>Tue Dec  9 14:51:06 2025</DATE>
+			</TYPETREE>
+		</TABLE>
+		<TABLE name="BCTC_DN_CTBC">
+			<TYPETREE>
+				<TREE>E:\\IBM\\ITX\\workspace2\\BCTC\\BCTC_DN_CTBC.mtt</TREE>
+				<DATE>Mon Dec  1 15:11:02 2025</DATE>
+			</TYPETREE>
+		</TABLE>
+		<TABLE name="BCTC_DN_BO_BC">
+			<TYPETREE>
+				<TREE>E:\\IBM\\ITX\\workspace2\\BCTC\\BCTC_DN_BO_BC.mtt</TREE>
+				<DATE>Mon Dec  1 15:10:35 2025</DATE>
+			</TYPETREE>
+		</TABLE>
+		<TABLE name="BCTC_DN_BC">
+			<TYPETREE>
+				<TREE>E:\\IBM\\ITX\\workspace2\\BCTC\\BCTC_DN_BC.mtt</TREE>
+				<DATE>Mon Dec  1 15:10:02 2025</DATE>
+			</TYPETREE>
+		</TABLE>
+		<TABLE name="BCTC_DM_LOAI_BC">
+			<TYPETREE>
+				<TREE>E:\\IBM\\ITX\\workspace2\\BCTC\\BCTC_DM_LOAI_BC.mtt</TREE>
+				<DATE>Mon Dec  1 15:09:24 2025</DATE>
+			</TYPETREE>
+		</TABLE>
+		<TABLE name="BCTC_DM_CTBC">
+			<TYPETREE>
+				<TREE>E:\\IBM\\ITX\\workspace2\\BCTC\\BCTC_DM_CTBC.mtt</TREE>
+				<DATE>Mon Dec  1 15:09:06 2025</DATE>
+			</TYPETREE>
+		</TABLE>
+		<TABLE name="T2B_DOCINFO_TCM">
+			<TYPETREE>
+				<TREE>E:\\IBM\\ITX\\workspace\\SFGExcelToDB\\DocInfoTCM.mtt</TREE>
+				<DATE>Tue May 13 14:50:55 2025</DATE>
+			</TYPETREE>
+		</TABLE>
+		<TABLE name="SFG_DSACH_TKHAI">
+			<TYPETREE>
+				<TREE>E:\\IBM\\ITX\\workspace\\SFGExcelToDB\\tbl_dsach_tkhai.mtt</TREE>
+				<DATE>Wed Apr 16 13:37:28 2025</DATE>
+			</TYPETREE>
+		</TABLE>
+		<TABLE name="FILE_INFO">
+			<TYPETREE>
+				<TREE>E:\\IBM\\ITX\\workspace\\SFGExcelToDB\\DocInfoTCM.mtt</TREE>
+				<DATE>Sat May 10 17:47:15 2025</DATE>
+			</TYPETREE>
+		</TABLE>
+		<TABLE name="ETA_DVVC_TTCHUNG">
+			<TYPETREE>
+				<TREE>C:\\Users\\admt2bf\\Downloads\\SFGExvelToDBv1.1\\ETA_DVVC_TTCHUNG.mtt</TREE>
+				<DATE>Mon Aug 25 14:16:31 2025</DATE>
+			</TYPETREE>
+		</TABLE>
+		<TABLE name="ETA_DVVC_TTCHITIET">
+			<TYPETREE>
+				<TREE>C:\\Users\\admt2bf\\Downloads\\SFGExvelToDBv1.1\\ETA_DVVC_TTCHITIET.mtt</TREE>
+				<DATE>Fri Jul 25 12:31:53 2025</DATE>
+			</TYPETREE>
+		</TABLE>
+		<TABLE name="ZTB_TMP_FF_DTL">
+			<TYPETREE>
+				<TREE>E:\\IBM\\ITX\\workspace\\SFGExvelToDB_UAT\\ZTB_TMP_FF_DTL.mtt</TREE>
+				<DATE>Wed Oct  8 09:44:45 2025</DATE>
+			</TYPETREE>
+		</TABLE>
+		<TABLE name="ZTB_TMP_FL_HDR">
+			<TYPETREE>
+				<TREE>E:\\IBM\\ITX\\workspace\\SFGExvelToDB_UAT\\ZTB_TMP_FL_HDR.mtt</TREE>
+				<DATE>Tue Oct  7 09:10:17 2025</DATE>
+			</TYPETREE>
+		</TABLE>
+		<TABLE name="ZTB_TMP_INFO_DTL">
+			<TYPETREE>
+				<TREE>E:\\IBM\\ITX\\workspace\\SFGExvelToDB_UAT\\ZTB_TMP_INFO_DTL.mtt</TREE>
+				<DATE>Tue Oct  7 09:10:38 2025</DATE>
+			</TYPETREE>
+		</TABLE>
+		<TABLE name="ZTB_TMP_TFF_DTL">
+			<TYPETREE>
+				<TREE>E:\\IBM\\ITX\\workspace\\SFGExvelToDB_UAT\\ZTB_TMP_TFF_DTL.mtt</TREE>
+				<DATE>Tue Oct  7 09:10:55 2025</DATE>
+			</TYPETREE>
+		</TABLE>
+		<TABLE name="BCTC_SL_CTBC">
+			<TYPETREE>
+				<TREE>C:\\Users\\ADMIN\\IBM\\ITX\\workspace\\BCTC\\BCTC\\BCTC_SL_CTBC.mtt</TREE>
+				<DATE>Thu Jan 15 14:09:49 2026</DATE>
+			</TYPETREE>
+		</TABLE>
+		<TABLE name="BCTC_SL_BO_BC">
+			<TYPETREE>
+				<TREE>E:\\IBM\\ITX\\workspace2\\BCTC\\BCTC_SL_BO_BC.mtt</TREE>
+				<DATE>Fri Dec 12 15:29:27 2025</DATE>
+			</TYPETREE>
+		</TABLE>
+	</DATABASE>
+	<DATABASE name="T2BDB">
+		<TYPE>ODBC</TYPE>
+		<PLATFORM>WINDOWS</PLATFORM>
+		<QUALIFIEDNAMES>true</QUALIFIEDNAMES>
+		<SURROUNDCHARS></SURROUNDCHARS>
+		<DESIGNSOURCE>t2bdb</DESIGNSOURCE>
+		<EXECUTIONSOURCE>t2bdb</EXECUTIONSOURCE>
+		<USER>T2B_OWNER</USER>
+		<PASSWORD.encrypted>$A.LmJM|KN</PASSWORD.encrypted>
+	</DATABASE>
+	<DATABASE name="t2buat">
+		<TYPE>ODBC</TYPE>
+		<PLATFORM>WINDOWS</PLATFORM>
+		<QUALIFIEDNAMES>true</QUALIFIEDNAMES>
+		<SURROUNDCHARS></SURROUNDCHARS>
+		<DESIGNSOURCE>t2buat</DESIGNSOURCE>
+		<EXECUTIONSOURCE>t2buat</EXECUTIONSOURCE>
+		<USER>t2b_owner</USER>
+		<PASSWORD.encrypted>$A.LmJM|KN</PASSWORD.encrypted>
+	</DATABASE>
+	<DATABASE name="odsODBC">
+		<TYPE>ODBC</TYPE>
+		<PLATFORM>WINDOWS</PLATFORM>
+		<QUALIFIEDNAMES>true</QUALIFIEDNAMES>
+		<SURROUNDCHARS></SURROUNDCHARS>
+		<DESIGNSOURCE>odsODBC</DESIGNSOURCE>
+		<EXECUTIONSOURCE>odsODBC</EXECUTIONSOURCE>
+		<USER>APP_TMDT_HOPLONG</USER>
+		<PASSWORD.encrypted>$F))i-gJ#zI&quot;]:-</PASSWORD.encrypted>
+	</DATABASE>
+	<DATABASE name="ETAXDB">
+		<TYPE>ODBC</TYPE>
+		<PLATFORM>WINDOWS</PLATFORM>
+		<QUALIFIEDNAMES>true</QUALIFIEDNAMES>
+		<SURROUNDCHARS></SURROUNDCHARS>
+		<DESIGNSOURCE>ETAXDB</DESIGNSOURCE>
+		<EXECUTIONSOURCE>ETAXDB</EXECUTIONSOURCE>
+		<USER>nccnn_owner</USER>
+		<PASSWORD.encrypted>$D|x((()~|(1,</PASSWORD.encrypted>
+	</DATABASE>
+	<DATABASE name="TMSUAT">
+		<TYPE>ODBC</TYPE>
+		<PLATFORM>WINDOWS</PLATFORM>
+		<QUALIFIEDNAMES>true</QUALIFIEDNAMES>
+		<SURROUNDCHARS></SURROUNDCHARS>
+		<DESIGNSOURCE>TMSUAT</DESIGNSOURCE>
+		<EXECUTIONSOURCE>TMSUAT</EXECUTIONSOURCE>
+		<USER>SAPSR3</USER>
+		<PASSWORD.encrypted>$A.LmJM|KN</PASSWORD.encrypted>
+	</DATABASE>
+	<DATABASE name="TTHCUAT">
+		<TYPE>ODBC</TYPE>
+		<PLATFORM>WINDOWS</PLATFORM>
+		<QUALIFIEDNAMES>true</QUALIFIEDNAMES>
+		<SURROUNDCHARS></SURROUNDCHARS>
+		<DESIGNSOURCE>TTHCUAT</DESIGNSOURCE>
+		<EXECUTIONSOURCE>TTHCUAT</EXECUTIONSOURCE>
+		<USER>dvc_app</USER>
+		<PASSWORD.encrypted>$@|K}xL0J</PASSWORD.encrypted>
+	</DATABASE>
+	<DATABASE name="DWHDB">
+		<TYPE>ODBC</TYPE>
+		<PLATFORM>WINDOWS</PLATFORM>
+		<QUALIFIEDNAMES>true</QUALIFIEDNAMES>
+		<SURROUNDCHARS></SURROUNDCHARS>
+		<DESIGNSOURCE>ODBCsfg</DESIGNSOURCE>
+		<EXECUTIONSOURCE>ODBCsfg</EXECUTIONSOURCE>
+		<USER>STG</USER>
+		<PASSWORD.encrypted>$Bz~L)|J,&amp;K</PASSWORD.encrypted>
+	</DATABASE>
+</MDQ>

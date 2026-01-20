@@ -1,0 +1,61 @@
+<168928-163420-12/09/25 14:20:17>:	Validating the adapter command...
+<168928-163420-12/09/25 14:20:17>:	Database type is ODBC
+<168928-163420-12/09/25 14:20:17>:	-CSTMT specified. Setting transaction scope to Card
+<168928-153212-12/09/25 14:20:17>:	Participating in active transaction.
+<168928-153212-12/09/25 14:20:17>:	Interface library version 10.1.1(21)
+<168928-153212-12/09/25 14:20:17>:	Map: E:\IBM\ITX\workspace2\BCTC\TKhai_BCTC_QD15.mmc,  Timestamp: 12/09/25 14:20:17.
+<168928-153212-12/09/25 14:20:17>:	Loading data for output card 192.
+<168928-153212-12/09/25 14:20:17>:	Database adapter: ODBC Version 10.1.1.0(21)
+<168928-153212-12/09/25 14:20:17>:	Starting database load to table T2B_BCTC_SL_CTBC...
+<168928-153212-12/09/25 14:20:17>:	Datasource : ODBCsfg
+<168928-153212-12/09/25 14:20:17>:	UserID     : sfg_user
+<168928-153212-12/09/25 14:20:17>:	Password   : *****
+<168928-153212-12/09/25 14:20:17>:	Context: Output Card, Transaction scope: Statement (-CSTMT command was specified, Count: 300000)
+<168928-153212-12/09/25 14:20:17>:	On Failure: Commit, On Success: Create
+<168928-153212-12/09/25 14:20:17>:	TRACE command specified, file: E:\IBM\ITX\workspace2\BCTC\TKhai_BCTC_QD15.dbl
+<168928-153212-12/09/25 14:20:17>:	Table name: T2B_BCTC_SL_CTBC
+<168928-153212-12/09/25 14:20:17>:	Update mode is off.
+<168928-153212-12/09/25 14:20:17>:	The columns are of the following types:
+<168928-153212-12/09/25 14:20:17>:	   Column 1 (ID_SL_BO_BC) type is UNICODE_VARCHAR, precision is 80.
+<168928-153212-12/09/25 14:20:17>:	   Column 2 (ID_CTBC) type is DECIMAL, precision is 10.
+<168928-153212-12/09/25 14:20:17>:	   Column 3 (ID_LOAI_BC) type is DECIMAL, precision is 10.
+<168928-153212-12/09/25 14:20:17>:	   Column 4 (KY_BC) type is DECIMAL, precision is 4.
+<168928-153212-12/09/25 14:20:17>:	   Column 5 (SO_DK) type is DECIMAL, precision is 20.
+<168928-153212-12/09/25 14:20:17>:	   Column 6 (SO_CK) type is DECIMAL, precision is 20.
+<168928-153212-12/09/25 14:20:17>:	   Column 7 (SO_CTHUC_DK) type is DECIMAL, precision is 20.
+<168928-153212-12/09/25 14:20:17>:	   Column 8 (SO_CTHUC_CK) type is DECIMAL, precision is 20.
+<168928-153212-12/09/25 14:20:17>:	   Column 9 (SO_DK_VND) type is DECIMAL, precision is 38.
+<168928-153212-12/09/25 14:20:17>:	   Column 10 (SO_CK_VND) type is DECIMAL, precision is 30.
+<168928-153212-12/09/25 14:20:17>:	   Column 11 (LOI_DK) type is UNICODE_VARCHAR, precision is 200.
+<168928-153212-12/09/25 14:20:17>:	   Column 12 (LOI_CK) type is UNICODE_VARCHAR, precision is 200.
+<168928-153212-12/09/25 14:20:17>:	   Column 13 (TH_MINH) type is UNICODE_VARCHAR, precision is 100.
+<168928-153212-12/09/25 14:20:17>:	   Column 14 (NGAY_CAP_NHAT) type is TIMESTAMP, precision is 19.
+<168928-153212-12/09/25 14:20:17>:	   Column 15 (NGUOI_CAP_NHAT) type is UNICODE_VARCHAR, precision is 30.
+<168928-153212-12/09/25 14:20:17>:	   Column 16 (GIA_TRI_PT) type is DECIMAL, precision is 20.
+<168928-153212-12/09/25 14:20:17>:	   Column 17 (MA_CTBC) type is UNICODE_VARCHAR, precision is 20.
+<168928-153212-12/09/25 14:20:17>:	   Column 18 (TEN_CTBC) type is UNICODE_VARCHAR, precision is 200.
+<168928-153212-12/09/25 14:20:17>:	   Column 19 (MA_DTNT) type is UNICODE_VARCHAR, precision is 28.
+<168928-153212-12/09/25 14:20:17>:	   Column 20 (ID_DN_BO_BC) type is DECIMAL, precision is 10.
+<168928-153212-12/09/25 14:20:17>:	   Column 21 (THU_TU) type is DECIMAL, precision is 4.
+<168928-153212-12/09/25 14:20:17>:	   Column 22 (LAN_NHAP) type is DECIMAL, precision is 2.
+<168928-153212-12/09/25 14:20:17>:	   Column 23 (MA_CTBC_MAP) type is UNICODE_VARCHAR, precision is 30.
+<168928-153212-12/09/25 14:20:17>:	   Column 24 (CQ_THUE) type is UNICODE_VARCHAR, precision is 10.
+<168928-153212-12/09/25 14:20:17>:	   Column 25 (KIEM_TOAN) type is DECIMAL, precision is 1.
+<168928-153212-12/09/25 14:20:17>:	   Column 26 (SYNC_STATUS) type is DECIMAL, precision is 2.
+<168928-153212-12/09/25 14:20:17>:	   Column 27 (SYNC_DATE_HUB) type is TIMESTAMP, precision is 19.
+<168928-153212-12/09/25 14:20:17>:	   Column 28 (STATUS_T2B) type is UNICODE_VARCHAR, precision is 2.
+<168928-153212-12/09/25 14:20:17>:	   Column 29 (PROCESS_TIME) type is TIMESTAMP, precision is 19.
+<168928-153212-12/09/25 14:20:17>:	The insert statement to be executed is:
+<168928-153212-12/09/25 14:20:17>:	INSERT INTO T2B_BCTC_SL_CTBC  VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+<168928-153212-12/09/25 14:20:17>:	INSERT INTO T2B_BCTC_SL_CTBC  VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+<168928-153212-12/09/25 14:20:17>:	Driver version is : 03.  Version 1 flag set to 0.
+<168928-153212-12/09/25 14:20:17>:	1 rows inserted.
+<168928-153212-12/09/25 14:20:17>:	Database load complete.
+<168928-153212-12/09/25 14:20:17>:	Committing the transaction since the scope is Card
+<168928-153212-12/09/25 14:20:17>:	Transaction commit succeeded.
+<168928-153212-12/09/25 14:20:17>:	Adapter Time = 0.0040 sec, Database Time = 0.0020 sec, Describe Time = 0.0010 sec
+<168928-153212-12/09/25 14:20:17>:	Connection 1: Connect Time = 0.0010 sec, Connect Database Time = 0.0020 sec, Connect CPU Time = 0.0000 sec
+<168928-153212-12/09/25 14:20:17>:	Returned status: (0) Success
+<168928-153212-12/09/25 14:20:17>:	Cleaning up and committing the transaction...
+<168928-153212-12/09/25 14:20:17>:	Transaction commit succeeded.
+<168928-153212-12/09/25 14:20:17>:	Returned status: (0) Success

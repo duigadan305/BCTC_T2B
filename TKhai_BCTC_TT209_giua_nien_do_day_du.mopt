@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mopt:mopt xmlns:mopt="http://www.ibm.com/websphere/dtx/ui/me/mopt">
+  <mopt:info activeInputCardNumber="0" activeOutputCardNumber="0" currentCardNumber="0" currentMapNumber="0" version="12.0"/>
+  <mopt:composition checksum="1">
+    <mopt:mapinfos name="TT209_Giua_Nien_Do_Day_Du" number="1" subMapCount="0"/>
+  </mopt:composition>
+  <mopt:debug/>
+  <mopt:runresults>
+    <mopt:results mapName="TT209_Giua_Nien_Do_Day_Du"/>
+  </mopt:runresults>
+  <mopt:editor>
+    <mopt:expansions cardName="ngaynop" mapName="TT209_Giua_Nien_Do_Day_Du"/>
+    <mopt:expansions cardName="ct100" mapName="TT209_Giua_Nien_Do_Day_Du"/>
+    <mopt:expansions cardName="input" isOutput="false" mapName="TT209_Giua_Nien_Do_Day_Du">
+      <mopt:path>3412:3413</mopt:path>
+      <mopt:path>3410:3412:3413</mopt:path>
+      <mopt:path>3402:3410:3412:3413</mopt:path>
+      <mopt:path>3309:3402:3410:3412:3413</mopt:path>
+      <mopt:path>2545:3402:3410:3412:3413</mopt:path>
+      <mopt:path>2255:2545:3402:3410:3412:3413</mopt:path>
+      <mopt:path>1821:3402:3410:3412:3413</mopt:path>
+      <mopt:path>2111:2255:2545:3402:3410:3412:3413</mopt:path>
+    </mopt:expansions>
+    <mopt:mapstates name=""/>
+    <mopt:mapstates name="TKhai_BCTC_TT209_gn_ddd"/>
+    <mopt:mapstates name="TT209_Giua_Nien_Do_Day_Du">
+      <mopt:cardstates index="0" name="input" number="1" output="false" side="0"/>
+      <mopt:cardstates index="1" name="ngaynop" number="5" output="false" side="0"/>
+      <mopt:cardstates index="0" name="ct100" number="1" output="true" side="2"/>
+    </mopt:mapstates>
+  </mopt:editor>
+</mopt:mopt>

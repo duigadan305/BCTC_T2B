@@ -1,0 +1,423 @@
+<MapAudit StartTime="15:18:35 December 18, 2025">
+
+<Platform> Platform API for Windows - Version 10.1.1(21)</Platform>
+
+<Burst count="1">
+
+<DataLog></DataLog>
+
+<ExecutionLog   burstreturn="12" ElapsedSec="0.0098">
+
+<inputstatus    card="1"   bytes="0"   adapterreturn="0"   contentreturn="0"/>
+<inputstatus    card="2"   bytes="0"   adapterreturn="-99999"   contentreturn="0"/>
+<inputstatus    card="3"   bytes="0"   adapterreturn="-99999"   contentreturn="0"/>
+<inputstatus    card="4"   bytes="0"   adapterreturn="-99999"   contentreturn="0"/>
+<inputstatus    card="5"   bytes="0"   adapterreturn="-99999"   contentreturn="0"/>
+
+</ExecutionLog>
+
+</Burst>
+
+<ExecutionSummary MapStatus="Error" mapreturn="12" ElapsedSec="0.0106" BurstRestartCount="0">
+   <Message>Source not available</Message>
+   <CommandLine>'E:\IBM\ITX\workspace2\BCTC\TKhai_BCTC_TT200_GND_TL_HN.mmc'</CommandLine>
+
+<SourceReport   card="1"   adapter="Sterling"   bytes="0"   adapterreturn="0">
+   <Message></Message>
+   <Settings>-c getProcessData -k PrimaryDocument</Settings>
+   <TimeStamp>07:00:00 January 1, 1970</TimeStamp>
+</SourceReport>
+
+<SourceReport   card="2"   adapter="Sterling"   bytes="0"   adapterreturn="-99999">
+   <Message>Adapter not found</Message>
+   <Settings>-c getProcessData -k /ProcessData/User</Settings>
+</SourceReport>
+
+<SourceReport   card="3"   adapter="Sterling"   bytes="0"   adapterreturn="-99999">
+   <Message>Adapter not found</Message>
+   <Settings>-c getProcessData -k /ProcessData/MSG_ID</Settings>
+</SourceReport>
+
+<SourceReport   card="4"   adapter="Sterling"   bytes="0"   adapterreturn="-99999">
+   <Message>Adapter not found</Message>
+   <Settings>-c getProcessData -k /ProcessData/MA_GIAODICH_TTHC</Settings>
+</SourceReport>
+
+<SourceReport   card="5"   adapter="Sterling"   bytes="0"   adapterreturn="-99999">
+   <Message>Adapter not found</Message>
+   <Settings>-c getProcessData -k /ProcessData/NGAY_NOP</Settings>
+</SourceReport>
+
+</ExecutionSummary>
+
+<MapSettings>
+
+<MapAudit switch="ON">
+   <Log executionsummary="Always" databurst="Always" databurst_sizevalidation="WrongSize" executionburst="Always" mapsettings="Always" datasettings="Always"/>
+   <Location type="File" action="Create">
+      <Directory type="Map">E:\IBM\ITX\workspace2\BCTC</Directory>
+      <FileName type="Custom" prefix="Unique">Mer_TKhai_BCTC_TT200_GND_TL_HN_513001765764326_20_GDT-T2BFILEDEV.log</FileName>
+   </Location>
+</MapAudit>
+
+<MapTrace switch="ON">
+   <Location type="File">
+      <Directory type="Map">E:\IBM\ITX\workspace2\BCTC</Directory>
+      <FileName type="Default">TKhai_BCTC_TT200_GND_TL_HN.mtr</FileName>
+   </Location>
+   <InputTrace switch="ON">
+      <Detail type="All">
+      </Detail>
+   </InputTrace>
+   <OutputTrace switch="ON">
+      <Detail type="All">
+      </Detail>
+   </OutputTrace>
+   <SummaryTrace switch="ON"></SummaryTrace>
+</MapTrace>
+
+<WorkSpace>
+   <Location type="File" action="Delete">
+      <Directory type="Map">E:\IBM\ITX\workspace2\BCTC</Directory>
+      <FileName type="Default" prefix="Unique"></FileName>
+   </Location>
+   <Paging>
+      <PageSize>64</PageSize>
+      <PageCount>8</PageCount>
+   </Paging>
+</WorkSpace>
+
+<CustomTimeZone switch="OFF"></CustomTimeZone>
+
+<SlidingCentury switch="OFF"></SlidingCentury>
+
+<CustomValidation switch="OFF"></CustomValidation>
+
+<Retry switch="ON">
+   <MaxAttempts>0</MaxAttempts>
+   <Interval>0</Interval>
+</Retry>
+
+<BurstRestart switch="OFF"></BurstRestart>
+
+<Warnings type="Every" action="Warn"></Warnings>
+
+</MapSettings>
+
+<DataSettings>
+
+<InputData card="1"   CardMode="Integral"   WorkArea="!Reuse">
+   <Backup switch="OFF"></Backup>
+   <Source adapter="Sterling" OnSuccess="Keep" OnFailure="Rollback" Scope="Map" Warnings="Ignore">
+      <Resource>-c getProcessData -k PrimaryDocument</Resource>
+      <Retry switch="OFF"></Retry>
+   </Source>
+</InputData>
+
+<InputData card="2"   CardMode="Integral"   WorkArea="!Reuse">
+   <Backup switch="OFF"></Backup>
+   <Source adapter="Sterling" OnSuccess="Keep" OnFailure="Rollback" Scope="Map" Warnings="Ignore">
+      <Resource>-c getProcessData -k /ProcessData/User</Resource>
+      <Retry switch="OFF"></Retry>
+   </Source>
+</InputData>
+
+<InputData card="3"   CardMode="Integral"   WorkArea="!Reuse">
+   <Backup switch="OFF"></Backup>
+   <Source adapter="Sterling" OnSuccess="Keep" OnFailure="Rollback" Scope="Map" Warnings="Ignore">
+      <Resource>-c getProcessData -k /ProcessData/MSG_ID</Resource>
+      <Retry switch="OFF"></Retry>
+   </Source>
+</InputData>
+
+<InputData card="4"   CardMode="Integral"   WorkArea="!Reuse">
+   <Backup switch="OFF"></Backup>
+   <Source adapter="Sterling" OnSuccess="Keep" OnFailure="Rollback" Scope="Map" Warnings="Ignore">
+      <Resource>-c getProcessData -k /ProcessData/MA_GIAODICH_TTHC</Resource>
+      <Retry switch="OFF"></Retry>
+   </Source>
+</InputData>
+
+<InputData card="5"   CardMode="Integral"   WorkArea="!Reuse">
+   <Backup switch="OFF"></Backup>
+   <Source adapter="Sterling" OnSuccess="Keep" OnFailure="Rollback" Scope="Map" Warnings="Ignore">
+      <Resource>-c getProcessData -k /ProcessData/NGAY_NOP</Resource>
+      <Retry switch="OFF"></Retry>
+   </Source>
+</InputData>
+
+<OutputData card="1">
+   <Backup switch="OFF"></Backup>
+   <Target adapter="Database" OnSuccess="Create" OnFailure="Commit" Scope="Map" Warnings="Ignore">
+      <Resource>0009</Resource>
+      <Retry switch="OFF"></Retry>
+   </Target>
+</OutputData>
+
+<OutputData card="2">
+   <Backup switch="OFF"></Backup>
+   <Target adapter="Database" OnSuccess="Create" OnFailure="Commit" Scope="Map" Warnings="Ignore">
+      <Resource>0310</Resource>
+      <Retry switch="OFF"></Retry>
+   </Target>
+</OutputData>
+
+<OutputData card="3">
+   <Backup switch="OFF"></Backup>
+   <Target adapter="Database" OnSuccess="Create" OnFailure="Commit" Scope="Map" Warnings="Ignore">
+      <Resource>0310</Resource>
+      <Retry switch="OFF"></Retry>
+   </Target>
+</OutputData>
+
+<OutputData card="4">
+   <Backup switch="OFF"></Backup>
+   <Target adapter="Database" OnSuccess="Create" OnFailure="Commit" Scope="Map" Warnings="Ignore">
+      <Resource>0310</Resource>
+      <Retry switch="OFF"></Retry>
+   </Target>
+</OutputData>
+
+<OutputData card="5">
+   <Backup switch="OFF"></Backup>
+   <Target adapter="Database" OnSuccess="Create" OnFailure="Commit" Scope="Map" Warnings="Ignore">
+      <Resource>0310</Resource>
+      <Retry switch="OFF"></Retry>
+   </Target>
+</OutputData>
+
+<OutputData card="6">
+   <Backup switch="OFF"></Backup>
+   <Target adapter="Database" OnSuccess="Create" OnFailure="Commit" Scope="Map" Warnings="Ignore">
+      <Resource>0310</Resource>
+      <Retry switch="OFF"></Retry>
+   </Target>
+</OutputData>
+
+<OutputData card="7">
+   <Backup switch="OFF"></Backup>
+   <Target adapter="Database" OnSuccess="Create" OnFailure="Commit" Scope="Map" Warnings="Ignore">
+      <Resource>0310</Resource>
+      <Retry switch="OFF"></Retry>
+   </Target>
+</OutputData>
+
+<OutputData card="8">
+   <Backup switch="OFF"></Backup>
+   <Target adapter="Database" OnSuccess="Create" OnFailure="Commit" Scope="Map" Warnings="Ignore">
+      <Resource>0310</Resource>
+      <Retry switch="OFF"></Retry>
+   </Target>
+</OutputData>
+
+<OutputData card="9">
+   <Backup switch="OFF"></Backup>
+   <Target adapter="Database" OnSuccess="Create" OnFailure="Commit" Scope="Map" Warnings="Ignore">
+      <Resource>0310</Resource>
+      <Retry switch="OFF"></Retry>
+   </Target>
+</OutputData>
+
+<OutputData card="10">
+   <Backup switch="OFF"></Backup>
+   <Target adapter="Database" OnSuccess="Create" OnFailure="Commit" Scope="Map" Warnings="Ignore">
+      <Resource>0310</Resource>
+      <Retry switch="OFF"></Retry>
+   </Target>
+</OutputData>
+
+<OutputData card="11">
+   <Backup switch="OFF"></Backup>
+   <Target adapter="Database" OnSuccess="Create" OnFailure="Commit" Scope="Map" Warnings="Ignore">
+      <Resource>0310</Resource>
+      <Retry switch="OFF"></Retry>
+   </Target>
+</OutputData>
+
+<OutputData card="12">
+   <Backup switch="OFF"></Backup>
+   <Target adapter="Database" OnSuccess="Create" OnFailure="Commit" Scope="Map" Warnings="Ignore">
+      <Resource>0310</Resource>
+      <Retry switch="OFF"></Retry>
+   </Target>
+</OutputData>
+
+<OutputData card="13">
+   <Backup switch="OFF"></Backup>
+   <Target adapter="Database" OnSuccess="Create" OnFailure="Commit" Scope="Map" Warnings="Ignore">
+      <Resource>0310</Resource>
+      <Retry switch="OFF"></Retry>
+   </Target>
+</OutputData>
+
+<OutputData card="14">
+   <Backup switch="OFF"></Backup>
+   <Target adapter="Database" OnSuccess="Create" OnFailure="Commit" Scope="Map" Warnings="Ignore">
+      <Resource>0310</Resource>
+      <Retry switch="OFF"></Retry>
+   </Target>
+</OutputData>
+
+<OutputData card="15">
+   <Backup switch="OFF"></Backup>
+   <Target adapter="Database" OnSuccess="Create" OnFailure="Commit" Scope="Map" Warnings="Ignore">
+      <Resource>0310</Resource>
+      <Retry switch="OFF"></Retry>
+   </Target>
+</OutputData>
+
+<OutputData card="16">
+   <Backup switch="OFF"></Backup>
+   <Target adapter="Database" OnSuccess="Create" OnFailure="Commit" Scope="Map" Warnings="Ignore">
+      <Resource>0310</Resource>
+      <Retry switch="OFF"></Retry>
+   </Target>
+</OutputData>
+
+<OutputData card="17">
+   <Backup switch="OFF"></Backup>
+   <Target adapter="Database" OnSuccess="Create" OnFailure="Commit" Scope="Map" Warnings="Ignore">
+      <Resource>0310</Resource>
+      <Retry switch="OFF"></Retry>
+   </Target>
+</OutputData>
+
+<OutputData card="18">
+   <Backup switch="OFF"></Backup>
+   <Target adapter="Database" OnSuccess="Create" OnFailure="Commit" Scope="Map" Warnings="Ignore">
+      <Resource>0310</Resource>
+      <Retry switch="OFF"></Retry>
+   </Target>
+</OutputData>
+
+<OutputData card="19">
+   <Backup switch="OFF"></Backup>
+   <Target adapter="Database" OnSuccess="Create" OnFailure="Commit" Scope="Map" Warnings="Ignore">
+      <Resource>0310</Resource>
+      <Retry switch="OFF"></Retry>
+   </Target>
+</OutputData>
+
+<OutputData card="20">
+   <Backup switch="OFF"></Backup>
+   <Target adapter="Database" OnSuccess="Create" OnFailure="Commit" Scope="Map" Warnings="Ignore">
+      <Resource>0310</Resource>
+      <Retry switch="OFF"></Retry>
+   </Target>
+</OutputData>
+
+<OutputData card="21">
+   <Backup switch="OFF"></Backup>
+   <Target adapter="Database" OnSuccess="Create" OnFailure="Commit" Scope="Map" Warnings="Ignore">
+      <Resource>0310</Resource>
+      <Retry switch="OFF"></Retry>
+   </Target>
+</OutputData>
+
+<OutputData card="22">
+   <Backup switch="OFF"></Backup>
+   <Target adapter="Database" OnSuccess="Create" OnFailure="Commit" Scope="Map" Warnings="Ignore">
+      <Resource>0310</Resource>
+      <Retry switch="OFF"></Retry>
+   </Target>
+</OutputData>
+
+<OutputData card="23">
+   <Backup switch="OFF"></Backup>
+   <Target adapter="Database" OnSuccess="Create" OnFailure="Commit" Scope="Map" Warnings="Ignore">
+      <Resource>0310</Resource>
+      <Retry switch="OFF"></Retry>
+   </Target>
+</OutputData>
+
+<OutputData card="24">
+   <Backup switch="OFF"></Backup>
+   <Target adapter="Database" OnSuccess="Create" OnFailure="Commit" Scope="Map" Warnings="Ignore">
+      <Resource>0310</Resource>
+      <Retry switch="OFF"></Retry>
+   </Target>
+</OutputData>
+
+<OutputData card="25">
+   <Backup switch="OFF"></Backup>
+   <Target adapter="Database" OnSuccess="Create" OnFailure="Commit" Scope="Map" Warnings="Ignore">
+      <Resource>0310</Resource>
+      <Retry switch="OFF"></Retry>
+   </Target>
+</OutputData>
+
+<OutputData card="26">
+   <Backup switch="OFF"></Backup>
+   <Target adapter="Database" OnSuccess="Create" OnFailure="Commit" Scope="Map" Warnings="Ignore">
+      <Resource>0310</Resource>
+      <Retry switch="OFF"></Retry>
+   </Target>
+</OutputData>
+
+<OutputData card="27">
+   <Backup switch="OFF"></Backup>
+   <Target adapter="Database" OnSuccess="Create" OnFailure="Commit" Scope="Map" Warnings="Ignore">
+      <Resource>0310</Resource>
+      <Retry switch="OFF"></Retry>
+   </Target>
+</OutputData>
+
+<OutputData card="28">
+   <Backup switch="OFF"></Backup>
+   <Target adapter="Database" OnSuccess="Create" OnFailure="Commit" Scope="Map" Warnings="Ignore">
+      <Resource>0310</Resource>
+      <Retry switch="OFF"></Retry>
+   </Target>
+</OutputData>
+
+<OutputData card="29">
+   <Backup switch="OFF"></Backup>
+   <Target adapter="Database" OnSuccess="Create" OnFailure="Commit" Scope="Map" Warnings="Ignore">
+      <Resource>0310</Resource>
+      <Retry switch="OFF"></Retry>
+   </Target>
+</OutputData>
+
+<OutputData card="30">
+   <Backup switch="OFF"></Backup>
+   <Target adapter="Database" OnSuccess="Create" OnFailure="Commit" Scope="Map" Warnings="Ignore">
+      <Resource>0310</Resource>
+      <Retry switch="OFF"></Retry>
+   </Target>
+</OutputData>
+
+<OutputData card="31">
+   <Backup switch="OFF"></Backup>
+   <Target adapter="Database" OnSuccess="Create" OnFailure="Commit" Scope="Map" Warnings="Ignore">
+      <Resource>0310</Resource>
+      <Retry switch="OFF"></Retry>
+   </Target>
+</OutputData>
+
+<OutputData card="32">
+   <Backup switch="OFF"></Backup>
+   <Target adapter="Database" OnSuccess="Create" OnFailure="Commit" Scope="Map" Warnings="Ignore">
+      <Resource>0310</Resource>
+      <Retry switch="OFF"></Retry>
+   </Target>
+</OutputData>
+
+<OutputData card="33">
+   <Backup switch="OFF"></Backup>
+   <Target adapter="Database" OnSuccess="Create" OnFailure="Commit" Scope="Map" Warnings="Ignore">
+      <Resource>0310</Resource>
+      <Retry switch="OFF"></Retry>
+   </Target>
+</OutputData>
+
+<OutputData card="34">
+   <Backup switch="OFF"></Backup>
+   <Target adapter="Database" OnSuccess="Create" OnFailure="Commit" Scope="Map" Warnings="Ignore">
+      <Resource>0310</Resource>
+      <Retry switch="OFF"></Retry>
+   </Target>
+</OutputData>
+
+</DataSettings>
+
+</MapAudit>

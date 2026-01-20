@@ -1,0 +1,36 @@
+<MapAudit StartTime="11:08:04 December 26, 2025">
+
+<Platform> Platform API for Windows - Version 10.1.1(21)</Platform>
+
+<ExecutionSummary MapStatus="Error" mapreturn="12" ElapsedSec="0.0136" BurstRestartCount="0">
+   <Message>Source not available</Message>
+   <CommandLine>'E:\IBM\ITX\workspace2\BCTC\TKhai_BCTC_TT24_Nam.mmc'</CommandLine>
+
+<SourceReport   card="1"   adapter="Sterling"   bytes="0"   adapterreturn="-99999">
+   <Message>Adapter not found</Message>
+   <Settings>-c getProcessData -k PrimaryDocument</Settings>
+</SourceReport>
+
+<SourceReport   card="2"   adapter="Sterling"   bytes="0"   adapterreturn="-99999">
+   <Message>Adapter not found</Message>
+   <Settings>-c getProcessData -k /ProcessData/User</Settings>
+</SourceReport>
+
+<SourceReport   card="3"   adapter="Sterling"   bytes="0"   adapterreturn="-99999">
+   <Message>Adapter not found</Message>
+   <Settings>-c getProcessData -k /ProcessData/MSG_ID</Settings>
+</SourceReport>
+
+<SourceReport   card="4"   adapter="Sterling"   bytes="0"   adapterreturn="-99999">
+   <Message>Adapter not found</Message>
+   <Settings>-c getProcessData -k /ProcessData/MA_GIAODICH_TTHC</Settings>
+</SourceReport>
+
+<SourceReport   card="5"   adapter="Sterling"   bytes="0"   adapterreturn="-99999">
+   <Message>Adapter not found</Message>
+   <Settings>-c getProcessData -k /ProcessData/NGAY_NOP</Settings>
+</SourceReport>
+
+</ExecutionSummary>
+
+</MapAudit>

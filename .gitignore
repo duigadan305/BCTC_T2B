@@ -1,0 +1,6 @@
+*.bak
+*.dbe
+bin/
+target/
+.vscode/
+.idea/

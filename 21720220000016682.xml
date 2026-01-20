@@ -1,0 +1,393 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<HSoThueDTu xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://kekhaithue.gdt.gov.vn/TKhaiThue">
+    <HSoKhaiThue id="_NODE_TO_SIGN">
+        <TTinChung>
+            <TTinDVu>
+                <maDVu>TVAN</maDVu>
+                <tenDVu>TVAN</tenDVu>
+                <pbanDVu>3.3.0</pbanDVu>
+                <ttinNhaCCapDVu />
+            </TTinDVu>
+            <TTinTKhaiThue>
+                <TKhaiThue>
+                    <maTKhai>51</maTKhai>
+                    <tenTKhai>BÁO CÁO TÀI CHÍNH BỘ 16 BCTC</tenTKhai>
+                    <moTaBMau>(Ban hành kèm theo Quyết định số 16/2007/QĐ-BTC Ngày 18/04/2007 của Thống đốc Ngân hàng nhà nước)</moTaBMau>
+                    <pbanTKhaiXML>2.2.6</pbanTKhaiXML>
+                    <loaiTKhai>C</loaiTKhai>
+                    <soLan>0</soLan>
+                    <KyKKhaiThue>
+                        <kieuKy>Y</kieuKy>
+                        <kyKKhai>2021</kyKKhai>
+                        <kyKKhaiTuNgay>01/01/2021</kyKKhaiTuNgay>
+                        <kyKKhaiDenNgay>31/12/2021</kyKKhaiDenNgay>
+                        <kyKKhaiTuThang />
+                        <kyKKhaiDenThang />
+                    </KyKKhaiThue>
+                    <maCQTNoiNop>70505</maCQTNoiNop>
+                    <tenCQTNoiNop>Chi cục Thuế Huyện Ninh Hải</tenCQTNoiNop>
+                    <ngayLapTKhai>2022-03-23</ngayLapTKhai>
+                    <GiaHan>
+                        <maLyDoGiaHan />
+                        <lyDoGiaHan />
+                    </GiaHan>
+                    <nguoiKy>Lê Thị Thúy Hà</nguoiKy>
+                    <ngayKy>2022-03-23</ngayKy>
+                    <nganhNgheKD>Tiền tệ</nganhNgheKD>
+                </TKhaiThue>
+                <NNT>
+                    <mst>4500241272</mst>
+                    <tenNNT>QUỸ TÍN DỤNG NHÂN DÂN NHƠN HẢI</tenNNT>
+                    <dchiNNT>Mỹ tường 2, Xã Nhơn Hải</dchiNNT>
+                    <phuongXa />
+                    <maHuyenNNT />
+                    <tenHuyenNNT>Huyện Ninh Hải</tenHuyenNNT>
+                    <maTinhNNT />
+                    <tenTinhNNT>Ninh Thuận</tenTinhNNT>
+                    <dthoaiNNT>068.3879139</dthoaiNNT>
+                    <faxNNT />
+                    <emailNNT>nhonhai.qtd@gmail.com</emailNNT>
+                </NNT>
+            </TTinTKhaiThue>
+        </TTinChung>
+        <CTieuTKhaiChinh>
+            <bctcDaKiemToan>0</bctcDaKiemToan>
+            <maYKienKToan />
+            <tenYKienKToan />
+            <ThuyetMinh>
+                <ctA_I_tMinh>V.01</ctA_I_tMinh>
+                <ctA_II_tMinh>V.02</ctA_II_tMinh>
+                <ctA_III_tMinh>V.03</ctA_III_tMinh>
+                <ctA_III_1_tMinh />
+                <ctA_III_2_tMinh />
+                <ctA_III_3_tMinh />
+                <ctA_IV_tMinh>V.04</ctA_IV_tMinh>
+                <ctA_IV_1_tMinh />
+                <ctA_IV_2_tMinh />
+                <ctA_V_tMinh>V.05</ctA_V_tMinh>
+                <ctA_VI_tMinh>V.06</ctA_VI_tMinh>
+                <ctA_VI_1_tMinh />
+                <ctA_VI_2_tMinh>V.07</ctA_VI_2_tMinh>
+                <ctA_VII_tMinh>V.08</ctA_VII_tMinh>
+                <ctA_VII_1_tMinh />
+                <ctA_VII_2_tMinh />
+                <ctA_VII_3_tMinh />
+                <ctA_VIII_tMinh>V.09</ctA_VIII_tMinh>
+                <ctA_VIII_1_tMinh />
+                <ctA_VIII_2_tMinh />
+                <ctA_VIII_3_tMinh />
+                <ctA_VIII_4_tMinh />
+                <ctA_VIII_5_tMinh />
+                <ctA_IX_tMinh />
+                <ctA_IX_1_tMinh>V.10</ctA_IX_1_tMinh>
+                <ctA_IX_1_a_tMinh />
+                <ctA_IX_1_b_tMinh />
+                <ctA_IX_2_tMinh>V.11</ctA_IX_2_tMinh>
+                <ctA_IX_2_a_tMinh />
+                <ctA_IX_2_b_tMinh />
+                <ctA_IX_3_tMinh>V.12</ctA_IX_3_tMinh>
+                <ctA_IX_3_a_tMinh />
+                <ctA_IX_3_b_tMinh />
+                <ctA_X_tMinh>V.13</ctA_X_tMinh>
+                <ctA_X_a_tMinh />
+                <ctA_X_b_tMinh />
+                <ctA_XI_tMinh>V.14</ctA_XI_tMinh>
+                <ctA_XI_1_tMinh>V.14.2</ctA_XI_1_tMinh>
+                <ctA_XI_2_tMinh />
+                <ctA_XI_3_tMinh>V.22.1</ctA_XI_3_tMinh>
+                <ctA_XI_4_tMinh>V.14</ctA_XI_4_tMinh>
+                <ctA_XI_4_1_tMinh>V.15</ctA_XI_4_1_tMinh>
+                <ctA_XI_5_tMinh>V.14.3</ctA_XI_5_tMinh>
+                <tongTsan_tMinh />
+                <ctB_I_tMinh>V.16</ctB_I_tMinh>
+                <ctB_II_tMinh>V.17</ctB_II_tMinh>
+                <ctB_II_1_tMinh />
+                <ctB_II_2_tMinh />
+                <ctB_III_tMinh>V.18</ctB_III_tMinh>
+                <ctB_IV_tMinh>V.05</ctB_IV_tMinh>
+                <ctB_V_tMinh>V.19</ctB_V_tMinh>
+                <ctB_VI_tMinh>V.20</ctB_VI_tMinh>
+                <ctB_VII_tMinh>V.22</ctB_VII_tMinh>
+                <ctB_VII_1_tMinh />
+                <ctB_VII_2_tMinh>V.22.2</ctB_VII_2_tMinh>
+                <ctB_VII_3_tMinh>V.21</ctB_VII_3_tMinh>
+                <ctB_VII_4_tMinh>V.21</ctB_VII_4_tMinh>
+                <tongNoPTRa_tMinh />
+                <ctB_VIII_tMinh>V.23</ctB_VIII_tMinh>
+                <ctB_VIII_1_tMinh />
+                <ctB_VIII_1_a_tMinh />
+                <ctB_VIII_1_b_tMinh />
+                <ctB_VIII_1_c_tMinh />
+                <ctB_VIII_1_d_tMinh />
+                <ctB_VIII_1_e_tMinh />
+                <ctB_VIII_1_g_tMinh />
+                <ctB_VIII_2_tMinh />
+                <ctB_VIII_3_tMinh />
+                <ctB_VIII_4_tMinh />
+                <ctB_VIII_5_tMinh />
+                <ctB_IX_tMinh />
+                <tongNoVon_tMinh />
+                <noTiemAn_tMinh />
+                <blanhVon_tMinh />
+                <cketNVu_tMinh />
+                <blanhKhac_tMinh />
+                <cketDuaRa_tMinh />
+                <cketTTro_tMinh />
+                <cketKhac_tMinh />
+            </ThuyetMinh>
+            <SoNamNay>
+                <ctA_I_nNay>833061710</ctA_I_nNay>
+                <ctA_II_nNay>65223017</ctA_II_nNay>
+                <ctA_III_nNay>58870029720</ctA_III_nNay>
+                <ctA_III_1_nNay>58870029720</ctA_III_1_nNay>
+                <ctA_III_2_nNay>0</ctA_III_2_nNay>
+                <ctA_III_3_nNay>0</ctA_III_3_nNay>
+                <ctA_IV_nNay>0</ctA_IV_nNay>
+                <ctA_IV_1_nNay>0</ctA_IV_1_nNay>
+                <ctA_IV_2_nNay>0</ctA_IV_2_nNay>
+                <ctA_V_nNay>0</ctA_V_nNay>
+                <ctA_VI_nNay>87507590160</ctA_VI_nNay>
+                <ctA_VI_1_nNay>88448632000</ctA_VI_1_nNay>
+                <ctA_VI_2_nNay>-941041840</ctA_VI_2_nNay>
+                <ctA_VII_nNay>0</ctA_VII_nNay>
+                <ctA_VII_1_nNay>0</ctA_VII_1_nNay>
+                <ctA_VII_2_nNay>0</ctA_VII_2_nNay>
+                <ctA_VII_3_nNay>0</ctA_VII_3_nNay>
+                <ctA_VIII_nNay>17000000</ctA_VIII_nNay>
+                <ctA_VIII_1_nNay>0</ctA_VIII_1_nNay>
+                <ctA_VIII_2_nNay>0</ctA_VIII_2_nNay>
+                <ctA_VIII_3_nNay>0</ctA_VIII_3_nNay>
+                <ctA_VIII_4_nNay>17000000</ctA_VIII_4_nNay>
+                <ctA_VIII_5_nNay>0</ctA_VIII_5_nNay>
+                <ctA_IX_nNay>0</ctA_IX_nNay>
+                <ctA_IX_1_nNay>0</ctA_IX_1_nNay>
+                <ctA_IX_1_a_nNay>200560200</ctA_IX_1_a_nNay>
+                <ctA_IX_1_b_nNay>-200560200</ctA_IX_1_b_nNay>
+                <ctA_IX_2_nNay>0</ctA_IX_2_nNay>
+                <ctA_IX_2_a_nNay>0</ctA_IX_2_a_nNay>
+                <ctA_IX_2_b_nNay>0</ctA_IX_2_b_nNay>
+                <ctA_IX_3_nNay>0</ctA_IX_3_nNay>
+                <ctA_IX_3_a_nNay>0</ctA_IX_3_a_nNay>
+                <ctA_IX_3_b_nNay>0</ctA_IX_3_b_nNay>
+                <ctA_X_nNay>0</ctA_X_nNay>
+                <ctA_X_a_nNay>0</ctA_X_a_nNay>
+                <ctA_X_b_nNay>0</ctA_X_b_nNay>
+                <ctA_XI_nNay>1921776036</ctA_XI_nNay>
+                <ctA_XI_1_nNay>168600000</ctA_XI_1_nNay>
+                <ctA_XI_2_nNay>1671886204</ctA_XI_2_nNay>
+                <ctA_XI_3_nNay>0</ctA_XI_3_nNay>
+                <ctA_XI_4_nNay>81289832</ctA_XI_4_nNay>
+                <ctA_XI_4_1_nNay>0</ctA_XI_4_1_nNay>
+                <ctA_XI_5_nNay>0</ctA_XI_5_nNay>
+                <tongTsan_nNay>149214680643</tongTsan_nNay>
+                <ctB_I_nNay>0</ctB_I_nNay>
+                <ctB_II_nNay>0</ctB_II_nNay>
+                <ctB_II_1_nNay>0</ctB_II_1_nNay>
+                <ctB_II_2_nNay>0</ctB_II_2_nNay>
+                <ctB_III_nNay>136610924707</ctB_III_nNay>
+                <ctB_IV_nNay>0</ctB_IV_nNay>
+                <ctB_V_nNay>0</ctB_V_nNay>
+                <ctB_VI_nNay>0</ctB_VI_nNay>
+                <ctB_VII_nNay>2914652198</ctB_VII_nNay>
+                <ctB_VII_1_nNay>1687335075</ctB_VII_1_nNay>
+                <ctB_VII_2_nNay>0</ctB_VII_2_nNay>
+                <ctB_VII_3_nNay>1227317123</ctB_VII_3_nNay>
+                <ctB_VII_4_nNay>0</ctB_VII_4_nNay>
+                <tongNoPTRa_nNay>139525576905</tongNoPTRa_nNay>
+                <ctB_VIII_nNay>9689103738</ctB_VIII_nNay>
+                <ctB_VIII_1_nNay>4466833100</ctB_VIII_1_nNay>
+                <ctB_VIII_1_a_nNay>4248750000</ctB_VIII_1_a_nNay>
+                <ctB_VIII_1_b_nNay>218083100</ctB_VIII_1_b_nNay>
+                <ctB_VIII_1_c_nNay>0</ctB_VIII_1_c_nNay>
+                <ctB_VIII_1_d_nNay>0</ctB_VIII_1_d_nNay>
+                <ctB_VIII_1_e_nNay>0</ctB_VIII_1_e_nNay>
+                <ctB_VIII_1_g_nNay>0</ctB_VIII_1_g_nNay>
+                <ctB_VIII_2_nNay>3472538127</ctB_VIII_2_nNay>
+                <ctB_VIII_3_nNay>0</ctB_VIII_3_nNay>
+                <ctB_VIII_4_nNay>0</ctB_VIII_4_nNay>
+                <ctB_VIII_5_nNay>1749732511</ctB_VIII_5_nNay>
+                <ctB_IX_nNay>0</ctB_IX_nNay>
+                <tongNoVon_nNay>149214680643</tongNoVon_nNay>
+                <noTiemAn_nNay>0</noTiemAn_nNay>
+                <blanhVon_nNay>0</blanhVon_nNay>
+                <cketNVu_nNay>0</cketNVu_nNay>
+                <blanhKhac_nNay>0</blanhKhac_nNay>
+                <cketDuaRa_nNay>0</cketDuaRa_nNay>
+                <cketTTro_nNay>0</cketTTro_nNay>
+                <cketKhac_nNay>0</cketKhac_nNay>
+            </SoNamNay>
+            <SoNamNgoai>
+                <ctA_I_nNgoai>2712475533</ctA_I_nNgoai>
+                <ctA_II_nNgoai>2060866116</ctA_II_nNgoai>
+                <ctA_III_nNgoai>42776769924</ctA_III_nNgoai>
+                <ctA_III_1_nNgoai>42776769924</ctA_III_1_nNgoai>
+                <ctA_III_2_nNgoai>0</ctA_III_2_nNgoai>
+                <ctA_III_3_nNgoai>0</ctA_III_3_nNgoai>
+                <ctA_IV_nNgoai>0</ctA_IV_nNgoai>
+                <ctA_IV_1_nNgoai>0</ctA_IV_1_nNgoai>
+                <ctA_IV_2_nNgoai>0</ctA_IV_2_nNgoai>
+                <ctA_V_nNgoai>0</ctA_V_nNgoai>
+                <ctA_VI_nNgoai>84760790825</ctA_VI_nNgoai>
+                <ctA_VI_1_nNgoai>85404912000</ctA_VI_1_nNgoai>
+                <ctA_VI_2_nNgoai>-644121175</ctA_VI_2_nNgoai>
+                <ctA_VII_nNgoai>0</ctA_VII_nNgoai>
+                <ctA_VII_1_nNgoai>0</ctA_VII_1_nNgoai>
+                <ctA_VII_2_nNgoai>0</ctA_VII_2_nNgoai>
+                <ctA_VII_3_nNgoai>0</ctA_VII_3_nNgoai>
+                <ctA_VIII_nNgoai>17000000</ctA_VIII_nNgoai>
+                <ctA_VIII_1_nNgoai>0</ctA_VIII_1_nNgoai>
+                <ctA_VIII_2_nNgoai>0</ctA_VIII_2_nNgoai>
+                <ctA_VIII_3_nNgoai>0</ctA_VIII_3_nNgoai>
+                <ctA_VIII_4_nNgoai>17000000</ctA_VIII_4_nNgoai>
+                <ctA_VIII_5_nNgoai>0</ctA_VIII_5_nNgoai>
+                <ctA_IX_nNgoai>8152200</ctA_IX_nNgoai>
+                <ctA_IX_1_nNgoai>8152200</ctA_IX_1_nNgoai>
+                <ctA_IX_1_a_nNgoai>200560200</ctA_IX_1_a_nNgoai>
+                <ctA_IX_1_b_nNgoai>-192408000</ctA_IX_1_b_nNgoai>
+                <ctA_IX_2_nNgoai>0</ctA_IX_2_nNgoai>
+                <ctA_IX_2_a_nNgoai>0</ctA_IX_2_a_nNgoai>
+                <ctA_IX_2_b_nNgoai>0</ctA_IX_2_b_nNgoai>
+                <ctA_IX_3_nNgoai>0</ctA_IX_3_nNgoai>
+                <ctA_IX_3_a_nNgoai>0</ctA_IX_3_a_nNgoai>
+                <ctA_IX_3_b_nNgoai>0</ctA_IX_3_b_nNgoai>
+                <ctA_X_nNgoai>0</ctA_X_nNgoai>
+                <ctA_X_a_nNgoai>0</ctA_X_a_nNgoai>
+                <ctA_X_b_nNgoai>0</ctA_X_b_nNgoai>
+                <ctA_XI_nNgoai>648313345</ctA_XI_nNgoai>
+                <ctA_XI_1_nNgoai>214400000</ctA_XI_1_nNgoai>
+                <ctA_XI_2_nNgoai>432131345</ctA_XI_2_nNgoai>
+                <ctA_XI_3_nNgoai>0</ctA_XI_3_nNgoai>
+                <ctA_XI_4_nNgoai>1782000</ctA_XI_4_nNgoai>
+                <ctA_XI_4_1_nNgoai>0</ctA_XI_4_1_nNgoai>
+                <ctA_XI_5_nNgoai>0</ctA_XI_5_nNgoai>
+                <tongTsan_nNgoai>132984367943</tongTsan_nNgoai>
+                <ctB_I_nNgoai>0</ctB_I_nNgoai>
+                <ctB_II_nNgoai>0</ctB_II_nNgoai>
+                <ctB_II_1_nNgoai>0</ctB_II_1_nNgoai>
+                <ctB_II_2_nNgoai>0</ctB_II_2_nNgoai>
+                <ctB_III_nNgoai>121786638407</ctB_III_nNgoai>
+                <ctB_IV_nNgoai>0</ctB_IV_nNgoai>
+                <ctB_V_nNgoai>0</ctB_V_nNgoai>
+                <ctB_VI_nNgoai>0</ctB_VI_nNgoai>
+                <ctB_VII_nNgoai>2659344959</ctB_VII_nNgoai>
+                <ctB_VII_1_nNgoai>1458026248</ctB_VII_1_nNgoai>
+                <ctB_VII_2_nNgoai>0</ctB_VII_2_nNgoai>
+                <ctB_VII_3_nNgoai>1201318711</ctB_VII_3_nNgoai>
+                <ctB_VII_4_nNgoai>0</ctB_VII_4_nNgoai>
+                <tongNoPTRa_nNgoai>124445983366</tongNoPTRa_nNgoai>
+                <ctB_VIII_nNgoai>8538384577</ctB_VIII_nNgoai>
+                <ctB_VIII_1_nNgoai>3970083100</ctB_VIII_1_nNgoai>
+                <ctB_VIII_1_a_nNgoai>3752000000</ctB_VIII_1_a_nNgoai>
+                <ctB_VIII_1_b_nNgoai>218083100</ctB_VIII_1_b_nNgoai>
+                <ctB_VIII_1_c_nNgoai>0</ctB_VIII_1_c_nNgoai>
+                <ctB_VIII_1_d_nNgoai>0</ctB_VIII_1_d_nNgoai>
+                <ctB_VIII_1_e_nNgoai>0</ctB_VIII_1_e_nNgoai>
+                <ctB_VIII_1_g_nNgoai>0</ctB_VIII_1_g_nNgoai>
+                <ctB_VIII_2_nNgoai>2882512127</ctB_VIII_2_nNgoai>
+                <ctB_VIII_3_nNgoai>0</ctB_VIII_3_nNgoai>
+                <ctB_VIII_4_nNgoai>0</ctB_VIII_4_nNgoai>
+                <ctB_VIII_5_nNgoai>1685789350</ctB_VIII_5_nNgoai>
+                <ctB_IX_nNgoai>0</ctB_IX_nNgoai>
+                <tongNoVon_nNgoai>132984367943</tongNoVon_nNgoai>
+                <noTiemAn_nNgoai>0</noTiemAn_nNgoai>
+                <blanhVon_nNgoai>0</blanhVon_nNgoai>
+                <cketNVu_nNgoai>0</cketNVu_nNgoai>
+                <blanhKhac_nNgoai>0</blanhKhac_nNgoai>
+                <cketDuaRa_nNgoai>0</cketDuaRa_nNgoai>
+                <cketTTro_nNgoai>0</cketTTro_nNgoai>
+                <cketKhac_nNgoai>0</cketKhac_nNgoai>
+            </SoNamNgoai>
+            <PhanKy>
+                <nguoiLapBieu />
+                <keToanTruong />
+                <ngayLap>2022-03-23</ngayLap>
+                <giamDoc>Lê Thị Thúy Hà</giamDoc>
+            </PhanKy>
+        </CTieuTKhaiChinh>
+        <PLuc>
+            <PL_KQHDXSKD>
+                <ThuyetMinh>
+                    <ct1_tMinh>VI.24</ct1_tMinh>
+                    <ct2_tMinh>VI.25</ct2_tMinh>
+                    <ctI_tMinh />
+                    <ct3_tMinh />
+                    <ct4_tMinh />
+                    <ctII_tMinh>VI.26</ctII_tMinh>
+                    <ctIII_tMinh>VI.27</ctIII_tMinh>
+                    <ctIV_tMinh>VI.28</ctIV_tMinh>
+                    <ctV_tMinh>VI.29</ctV_tMinh>
+                    <ct5_tMinh />
+                    <ct6_tMinh />
+                    <ctVI_tMinh>VI.31</ctVI_tMinh>
+                    <ctVII_tMinh>VI.30</ctVII_tMinh>
+                    <ctVIII_tMinh>VI.32</ctVIII_tMinh>
+                    <ctIX_tMinh />
+                    <ctX_tMinh />
+                    <ctXI_tMinh />
+                    <ct7_tMinh />
+                    <ct8_tMinh />
+                    <ctXII_tMinh>VI.33</ctXII_tMinh>
+                    <ctXIII_tMinh />
+                    <ctXIV_tMinh />
+                    <ctXV_tMinh />
+                </ThuyetMinh>
+                <SoNamNay>
+                    <ct1_nNay>12907154354</ct1_nNay>
+                    <ct2_nNay>6218155123</ct2_nNay>
+                    <ctI_nNay>6688999231</ctI_nNay>
+                    <ct3_nNay>52833769</ct3_nNay>
+                    <ct4_nNay>225155414</ct4_nNay>
+                    <ctII_nNay>-172321645</ctII_nNay>
+                    <ctIII_nNay>0</ctIII_nNay>
+                    <ctIV_nNay>0</ctIV_nNay>
+                    <ctV_nNay>0</ctV_nNay>
+                    <ct5_nNay>21664495</ct5_nNay>
+                    <ct6_nNay>5270000</ct6_nNay>
+                    <ctVI_nNay>16394495</ctVI_nNay>
+                    <ctVII_nNay>0</ctVII_nNay>
+                    <ctVIII_nNay>4069525515</ctVIII_nNay>
+                    <ctIX_nNay>2463546566</ctIX_nNay>
+                    <ctX_nNay>355395494</ctX_nNay>
+                    <ctXI_nNay>2108151072</ctXI_nNay>
+                    <ct7_nNay>358418561</ct7_nNay>
+                    <ct8_nNay>0</ct8_nNay>
+                    <ctXII_nNay>358418561</ctXII_nNay>
+                    <ctXIII_nNay>1749732511</ctXIII_nNay>
+                    <ctXIV_nNay>0</ctXIV_nNay>
+                    <ctXV_nNay>0</ctXV_nNay>
+                </SoNamNay>
+                <SoNamNgoai>
+                    <ct1_nNgoai>11983071583</ct1_nNgoai>
+                    <ct2_nNgoai>6193754521</ct2_nNgoai>
+                    <ctI_nNgoai>5789317062</ctI_nNgoai>
+                    <ct3_nNgoai>64035714</ct3_nNgoai>
+                    <ct4_nNgoai>270580106</ct4_nNgoai>
+                    <ctII_nNgoai>-206544392</ctII_nNgoai>
+                    <ctIII_nNgoai>0</ctIII_nNgoai>
+                    <ctIV_nNgoai>0</ctIV_nNgoai>
+                    <ctV_nNgoai>0</ctV_nNgoai>
+                    <ct5_nNgoai>11610930</ct5_nNgoai>
+                    <ct6_nNgoai>5189000</ct6_nNgoai>
+                    <ctVI_nNgoai>6421930</ctVI_nNgoai>
+                    <ctVII_nNgoai>235200</ctVII_nNgoai>
+                    <ctVIII_nNgoai>3603589143</ctVIII_nNgoai>
+                    <ctIX_nNgoai>1985840657</ctIX_nNgoai>
+                    <ctX_nNgoai>66112777</ctX_nNgoai>
+                    <ctXI_nNgoai>1919727880</ctXI_nNgoai>
+                    <ct7_nNgoai>233938530</ct7_nNgoai>
+                    <ct8_nNgoai>0</ct8_nNgoai>
+                    <ctXII_nNgoai>233938530</ctXII_nNgoai>
+                    <ctXIII_nNgoai>1685789350</ctXIII_nNgoai>
+                    <ctXIV_nNgoai>0</ctXIV_nNgoai>
+                    <ctXV_nNgoai>0</ctXV_nNgoai>
+                </SoNamNgoai>
+                <PhanKy>
+                    <nguoiLapBieu />
+                    <keToanTruong />
+                    <ngayLap>2022-03-23</ngayLap>
+                    <giamDoc>Lê Thị Thúy Hà</giamDoc>
+                </PhanKy>
+            </PL_KQHDXSKD>
+        </PLuc>
+    </HSoKhaiThue>
+</HSoThueDTu>

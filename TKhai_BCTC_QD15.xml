@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<HSoThueDTu xmlns="http://kekhaithue.gdt.gov.vn/TKhaiThue" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<HSoKhaiThue>
+		<TTinChung>
+			<TTinDVu>
+				<maDVu>01</maDVu>
+				<tenDVu>Dịch vụ kê khai thuế điện tử</tenDVu>
+				<pbanDVu>1.0</pbanDVu>
+				<ttinNhaCCapDVu>Tổng cục Thuế</ttinNhaCCapDVu>
+			</TTinDVu>
+			<TTinTKhaiThue>
+				<TKhaiThue>
+					<maTKhai>01/BCTC</maTKhai>
+					<tenTKhai>Báo cáo tài chính theo Quyết định 15</tenTKhai>
+					<moTaBMau>Mẫu số B 01 - DN ban hành kèm theo Quyết định số 15/2006/QĐ-BTC</moTaBMau>
+					<pbanTKhaiXML>2.0.0</pbanTKhaiXML>
+					<loaiTKhai>C</loaiTKhai>
+					<soLan>0</soLan>
+					<KyKKhaiThue>
+						<kieuKy>Y</kieuKy>
+						<kyKKhai>2024</kyKKhai>
+						<kyKKhaiTuNgay>01/01/2024</kyKKhaiTuNgay>
+						<kyKKhaiDenNgay>31/12/2024</kyKKhaiDenNgay>
+						<kyKKhaiTuThang>01/2024</kyKKhaiTuThang>
+						<kyKKhaiDenThang>12/2024</kyKKhaiDenThang>
+					</KyKKhaiThue>
+					<maCQTNoiNop>TCT</maCQTNoiNop>
+					<tenCQTNoiNop>Tổng cục Thuế</tenCQTNoiNop>
+					<ngayLapTKhai>01/12/2025</ngayLapTKhai>
+					<nguoiKy>Nguyễn Văn A</nguoiKy>
+					<ngayKy>01/12/2025</ngayKy>
+					<nganhNgheKD>Kinh doanh thương mại</nganhNgheKD>
+				</TKhaiThue>
+				<NNT>
+					<mst>0123456789</mst>
+					<tenNNT>CÔNG TY TNHH MẪU</tenNNT>
+					<dchiNNT>123 Đường ABC, Phường XYZ</dchiNNT>
+					<phuongXa>Phường XYZ</phuongXa>
+					<maHuyenNNT>001</maHuyenNNT>
+					<tenHuyenNNT>Quận Hai Bà Trưng</tenHuyenNNT>
+					<maTinhNNT>01</maTinhNNT>
+					<tenTinhNNT>Hà Nội</tenTinhNNT>
+					<dthoaiNNT>0243456789</dthoaiNNT>
+					<faxNNT>0243456788</faxNNT>
+					<emailNNT>contact@congty.vn</emailNNT>
+				</NNT>
+			</TTinTKhaiThue>
+		</TTinChung>
+		<CTieuTKhaiChinh>
+			<bctcDaKiemToan>true</bctcDaKiemToan>
+			<maYKienKToan>01</maYKienKToan>
+			<tenYKienKToan>Chấp nhận toàn phần</tenYKienKToan>
+			<ThuyetMinh>
+				<ct100_tMinh>Tiền và tương đương tiền, đầu tư tài chính ngắn hạn, phải thu ngắn hạn, hàng tồn kho...</ct100_tMinh>
+				<ct110_tMinh>Tiền mặt, tiền gửi ngân hàng, các khoản tương đương tiền</ct110_tMinh>
+				<ct111_tMinh>Tiền mặt tại quỹ, tiền gửi ngân hàng không kỳ hạn</ct111_tMinh>
+				<ct112_tMinh>Tiền gửi có kỳ hạn dưới 3 tháng, đầu tư ngắn hạn có tính thanh khoản cao</ct112_tMinh>
+				<ct120_tMinh>Chứng khoán kinh doanh, đầu tư nắm giữ đến ngày đáo hạn</ct120_tMinh>
+				<ct121_tMinh>Cổ phiếu, trái phiếu, kỳ phiếu...</ct121_tMinh>
+				<ct129_tMinh>Dự phòng giảm giá chứng khoán kinh doanh</ct129_tMinh>
+				<ct130_tMinh>Phải thu của khách hàng, trả trước cho người bán...</ct130_tMinh>
+				<ct131_tMinh>Phải thu từ bán hàng hóa, dịch vụ</ct131_tMinh>
+				<ct132_tMinh>Ứng trước cho nhà cung cấp</ct132_tMinh>
+				<ct133_tMinh>Phải thu nội bộ đơn vị trực thuộc</ct133_tMinh>
+				<ct134_tMinh>Phải thu theo tiến độ hợp đồng xây dựng</ct134_tMinh>
+				<ct135_tMinh>Phải thu khác về thuế, tạm ứng...</ct135_tMinh>
+				<ct139_tMinh>Dự phòng phải thu khó đòi</ct139_tMinh>
+				<ct140_tMinh>Nguyên liệu, công cụ dụng cụ, thành phẩm, hàng hóa...</ct140_tMinh>
+				<ct141_tMinh>Hàng tồn kho theo giá gốc</ct141_tMinh>
+				<ct149_tMinh>Dự phòng giảm giá hàng tồn kho</ct149_tMinh>
+				<ct150_tMinh>Chi phí trả trước, thuế GTGT, thuế khác...</ct150_tMinh>
+				<ct151_tMinh>Chi phí trả trước ngắn hạn</ct151_tMinh>
+				<ct152_tMinh>Thuế GTGT được khấu trừ</ct152_tMinh>
+				<ct154_tMinh>Thuế và các khoản phải thu Nhà nước</ct154_tMinh>
+				<ct158_tMinh>Tài sản ngắn hạn khác</ct158_tMinh>
+				<ct200_tMinh>Tài sản cố định, đầu tư dài hạn, chi phí trả trước dài hạn...</ct200_tMinh>
+				<ct210_tMinh>Phải thu dài hạn từ khách hàng, vốn kinh doanh tại đơn vị trực thuộc...</ct210_tMinh>
+				<ct211_tMinh>Phải thu dài hạn của khách hàng</ct211_tMinh>
+				<ct212_tMinh>Vốn kinh doanh ở đơn vị trực thuộc</ct212_tMinh>
+				<ct213_tMinh>Phải thu nội bộ dài hạn</ct213_tMinh>
+				<ct218_tMinh>Phải thu dài hạn khác</ct218_tMinh>
+				<ct219_tMinh>Dự phòng phải thu dài hạn khó đòi</ct219_tMinh>
+				<ct220_tMinh>Tài sản cố định hữu hình, vô hình, thuê tài chính...</ct220_tMinh>
+				<ct221_tMinh>Nhà cửa, máy móc thiết bị, phương tiện vận tải...</ct221_tMinh>
+				<ct222_tMinh>Hao mòn lũy kế tài sản cố định hữu hình</ct222_tMinh>
+				<ct223_tMinh>Bản quyền, nhãn hiệu, phần mềm...</ct223_tMinh>
+				<ct224_tMinh>Hao mòn lũy kế tài sản cố định vô hình</ct224_tMinh>
+				<ct227_tMinh>Tài sản thuê tài chính</ct227_tMinh>
+				<ct228_tMinh>Hao mòn lũy kế tài sản thuê tài chính</ct228_tMinh>
+				<ct229_tMinh>Tài sản cố định khác</ct229_tMinh>
+				<ct230_tMinh>Bất động sản đầu tư</ct230_tMinh>
+				<ct231_tMinh>Nguyên giá bất động sản đầu tư</ct231_tMinh>
+				<ct232_tMinh>Hao mòn lũy kế bất động sản đầu tư</ct232_tMinh>
+				<ct240_tMinh>Tài sản dở dang dài hạn</ct240_tMinh>
+				<ct241_tMinh>Chi phí sản xuất kinh doanh dở dang dài hạn</ct241_tMinh>
+				<ct242_tMinh>Chi phí xây dựng cơ bản dở dang</ct242_tMinh>
+				<ct250_tMinh>Đầu tư vào công ty con, công ty liên doanh, liên kết...</ct250_tMinh>
+				<ct251_tMinh>Đầu tư vào công ty con</ct251_tMinh>
+				<ct252_tMinh>Đầu tư vào công ty liên doanh, liên kết</ct252_tMinh>
+				<ct253_tMinh>Đầu tư góp vốn vào đơn vị khác</ct253_tMinh>
+				<ct254_tMinh>Dự phòng giảm giá đầu tư vào đơn vị khác</ct254_tMinh>
+				<ct255_tMinh>Đầu tư nắm giữ đến ngày đáo hạn</ct255_tMinh>
+				<ct260_tMinh>Tài sản dài hạn khác</ct260_tMinh>
+				<ct261_tMinh>Chi phí trả trước dài hạn</ct261_tMinh>
+				<ct262_tMinh>Tài sản thuế thu nhập hoãn lại</ct262_tMinh>
+				<ct268_tMinh>Tài sản dài hạn khác</ct268_tMinh>
+				<ct269_tMinh>Lợi thế thương mại</ct269_tMinh>
+				<ct270_tMinh>Tổng cộng tài sản</ct270_tMinh>
+				<ct300_tMinh>Vay ngắn hạn, phải trả người bán, thuế, người lao động...</ct300_tMinh>
+				<ct310_tMinh>Vay và nợ ngắn hạn</ct310_tMinh>
+				<ct311_tMinh>Vay ngắn hạn</ct311_tMinh>
+				<ct312_tMinh>Nợ dài hạn đến hạn trả</ct312_tMinh>
+				<ct313_tMinh>Thuê tài chính ngắn hạn</ct313_tMinh>
+				<ct320_tMinh>Phải trả người bán</ct320_tMinh>
+				<ct321_tMinh>Phải trả cho người bán</ct321_tMinh>
+				<ct322_tMinh>Người mua trả tiền trước</ct322_tMinh>
+				<ct323_tMinh>Thuế và các khoản phải nộp Nhà nước</ct323_tMinh>
+				<ct324_tMinh>Phải trả người lao động</ct324_tMinh>
+				<ct325_tMinh>Chi phí phải trả</ct325_tMinh>
+				<ct326_tMinh>Phải trả nội bộ</ct326_tMinh>
+				<ct327_tMinh>Phải trả theo tiến độ kế hoạch hợp đồng xây dựng</ct327_tMinh>
+				<ct330_tMinh>Doanh thu chưa thực hiện</ct330_tMinh>
+				<ct331_tMinh>Doanh thu chưa thực hiện ngắn hạn</ct331_tMinh>
+				<ct332_tMinh>Phải trả ngắn hạn khác</ct332_tMinh>
+				<ct333_tMinh>Dự phòng phải trả ngắn hạn</ct333_tMinh>
+				<ct334_tMinh>Quỹ khen thưởng phúc lợi</ct334_tMinh>
+				<ct335_tMinh>Quỹ bình ổn giá</ct335_tMinh>
+				<ct336_tMinh>Giao dịch mua bán lại trái phiếu chính phủ</ct336_tMinh>
+				<ct340_tMinh>Nợ dài hạn</ct340_tMinh>
+				<ct341_tMinh>Phải trả dài hạn người bán</ct341_tMinh>
+				<ct342_tMinh>Chi phí phải trả dài hạn</ct342_tMinh>
+				<ct343_tMinh>Phải trả nội bộ dài hạn</ct343_tMinh>
+				<ct344_tMinh>Phải trả dài hạn khác</ct344_tMinh>
+				<ct345_tMinh>Vay và nợ dài hạn</ct345_tMinh>
+				<ct346_tMinh>Trái phiếu chuyển đổi</ct346_tMinh>
+				<ct347_tMinh>Thuê tài chính dài hạn</ct347_tMinh>
+				<ct348_tMinh>Dự phòng trợ cấp mất việc làm</ct348_tMinh>
+				<ct349_tMinh>Dự phòng phải trả dài hạn</ct349_tMinh>
+				<ct350_tMinh>Doanh thu chưa thực hiện dài hạn</ct350_tMinh>
+				<ct351_tMinh>Quỹ phát triển khoa học công nghệ</ct351_tMinh>
+				<ct352_tMinh>Thuế thu nhập hoãn lại phải trả</ct352_tMinh>
+				<ct400_tMinh>Vốn đầu tư, thизлишек vốn, quỹ đầu tư phát triển, lợi nhuận chưa phân phối...</ct400_tMinh>
+				<ct401_tMinh>Vốn đầu tư của chủ sở hữu</ct401_tMinh>
+				<ct402_tMinh>Thặng dư vốn cổ phần</ct402_tMinh>
+				<ct403_tMinh>Vốn khác của chủ sở hữu</ct403_tMinh>
+				<ct404_tMinh>Cổ phiếu quỹ</ct404_tMinh>
+				<ct405_tMinh>Chênh lệch đánh giá lại tài sản</ct405_tMinh>
+				<ct406_tMinh>Chênh lệch tỷ giá hối đoái</ct406_tMinh>
+				<ct407_tMinh>Quỹ đầu tư phát triển</ct407_tMinh>
+				<ct408_tMinh>Quỹ dự phòng tài chính</ct408_tMinh>
+				<ct409_tMinh>Quỹ khác thuộc vốn chủ sở hữu</ct409_tMinh>
+				<ct410_tMinh>Lợi nhuận sau thuế chưa phân phối</ct410_tMinh>
+				<ct411_tMinh>Lợi nhuận sau thuế chưa phân phối</ct411_tMinh>
+				<ct412_tMinh>Nguồn vốn đầu tư XDCB</ct412_tMinh>
+				<ct413_tMinh>Quỹ hỗ trợ sắp xếp doanh nghiệp</ct413_tMinh>
+				<ct414_tMinh>Lợi ích cổ đông không kiểm soát</ct414_tMinh>
+				<ct440_tMinh>Tổng cộng nguồn vốn</ct440_tMinh>
+				<ct01_bckqkd>Doanh thu bán hàng và cung cấp dịch vụ</ct01_bckqkd>
+				<ct02_bckqkd>Các khoản giảm trừ doanh thu</ct02_bckqkd>
+				<ct10_bckqkd>Doanh thu thuần về bán hàng và cung cấp dịch vụ</ct10_bckqkd>
+				<ct11_bckqkd>Giá vốn hàng bán</ct11_bckqkd>
+				<ct20_bckqkd>Lợi nhuận gộp về bán hàng và cung cấp dịch vụ</ct20_bckqkd>
+				<ct21_bckqkd>Doanh thu hoạt động tài chính</ct21_bckqkd>
+				<ct22_bckqkd>Chi phí tài chính</ct22_bckqkd>
+				<ct23_bckqkd>Trong đó: Chi phí lãi vay</ct23_bckqkd>
+				<ct24_bckqkd>Chi phí bán hàng</ct24_bckqkd>
+				<ct25_bckqkd>Chi phí quản lý doanh nghiệp</ct25_bckqkd>
+				<ct30_bckqkd>Lợi nhuận thuần từ hoạt động kinh doanh</ct30_bckqkd>
+				<ct31_bckqkd>Thu nhập khác</ct31_bckqkd>
+				<ct32_bckqkd>Chi phí khác</ct32_bckqkd>
+				<ct40_bckqkd>Lợi nhuận khác</ct40_bckqkd>
+				<ct50_bckqkd>Tổng lợi nhuận kế toán trước thuế</ct50_bckqkd>
+				<ct51_bckqkd>Chi phí thuế TNDN hiện hành</ct51_bckqkd>
+				<ct52_bckqkd>Chi phí thuế TNDN hoãn lại</ct52_bckqkd>
+				<ct60_bckqkd>Lợi nhuận sau thuế thu nhập doanh nghiệp</ct60_bckqkd>
+				<ct61_bckqkd>Lợi ích của cổ đông thiểu số</ct61_bckqkd>
+				<ct70_bckqkd>Lợi nhuận sau thuế của cổ đông công ty mẹ</ct70_bckqkd>
+				<ct71_bckqkd>Lãi cơ bản trên cổ phiếu</ct71_bckqkd>
+				<ct72_bckqkd>Lãi suy giảm trên cổ phiếu</ct72_bckqkd>
+				<LuuChuyenTienTe>
+					<PhuongPhapTrucTiep>
+						<ct01_ppTTiep>5000000000</ct01_ppTTiep>
+						<ct02_ppTTiep>3500000000</ct02_ppTTiep>
+						<ct03_ppTTiep>300000000</ct03_ppTTiep>
+						<ct04_ppTTiep>100000000</ct04_ppTTiep>
+						<ct05_ppTTiep>50000000</ct05_ppTTiep>
+						<ct06_ppTTiep>1800000000</ct06_ppTTiep>
+						<ct07_ppTTiep>200000000</ct07_ppTTiep>
+						<ct08_ppTTiep>400000000</ct08_ppTTiep>
+						<ct09_ppTTiep>80000000</ct09_ppTTiep>
+						<ct10_ppTTiep>150000000</ct10_ppTTiep>
+						<ct11_ppTTiep>100000000</ct11_ppTTiep>
+						<ct20_ppTTiep>970000000</ct20_ppTTiep>
+						<ct21_ppTTiep>500000000</ct21_ppTTiep>
+						<ct22_ppTTiep>50000000</ct22_ppTTiep>
+						<ct23_ppTTiep>0</ct23_ppTTiep>
+						<ct24_ppTTiep>0</ct24_ppTTiep>
+						<ct25_ppTTiep>200000000</ct25_ppTTiep>
+						<ct26_ppTTiep>0</ct26_ppTTiep>
+						<ct27_ppTTiep>30000000</ct27_ppTTiep>
+						<ct30_ppTTiep>-620000000</ct30_ppTTiep>
+						<ct31_ppTTiep>0</ct31_ppTTiep>
+						<ct32_ppTTiep>0</ct32_ppTTiep>
+						<ct33_ppTTiep>800000000</ct33_ppTTiep>
+						<ct34_ppTTiep>400000000</ct34_ppTTiep>
+						<ct35_ppTTiep>0</ct35_ppTTiep>
+						<ct36_ppTTiep>100000000</ct36_ppTTiep>
+						<ct40_ppTTiep>300000000</ct40_ppTTiep>
+						<ct50_ppTTiep>650000000</ct50_ppTTiep>
+						<ct60_ppTTiep>1000000000</ct60_ppTTiep>
+						<ct61_ppTTiep>0</ct61_ppTTiep>
+						<ct70_ppTTiep>1650000000</ct70_ppTTiep>
+					</PhuongPhapTrucTiep>
+					<PhuongPhapGTiep>
+						<ct01_ppGTiep>800000000</ct01_ppGTiep>
+						<ct02_ppGTiep>200000000</ct02_ppGTiep>
+						<ct03_ppGTiep>-50000000</ct03_ppGTiep>
+						<ct04_ppGTiep>-100000000</ct04_ppGTiep>
+						<ct05_ppGTiep>-200000000</ct05_ppGTiep>
+						<ct06_ppGTiep>150000000</ct06_ppGTiep>
+						<ct08_ppGTiep>-100000000</ct08_ppGTiep>
+						<ct09_ppGTiep>50000000</ct09_ppGTiep>
+						<ct10_ppGTiep>-80000000</ct10_ppGTiep>
+						<ct11_ppGTiep>100000000</ct11_ppGTiep>
+						<ct12_ppGTiep>-30000000</ct12_ppGTiep>
+						<ct13_ppGTiep>80000000</ct13_ppGTiep>
+						<ct14_ppGTiep>150000000</ct14_ppGTiep>
+						<ct15_ppGTiep>100000000</ct15_ppGTiep>
+						<ct16_ppGTiep>50000000</ct16_ppGTiep>
+						<ct20_ppGTiep>970000000</ct20_ppGTiep>
+						<ct21_ppGTiep>500000000</ct21_ppGTiep>
+						<ct22_ppGTiep>50000000</ct22_ppGTiep>
+						<ct23_ppGTiep>0</ct23_ppGTiep>
+						<ct24_ppGTiep>0</ct24_ppGTiep>
+						<ct25_ppGTiep>200000000</ct25_ppGTiep>
+						<ct26_ppGTiep>0</ct26_ppGTiep>
+						<ct27_ppGTiep>30000000</ct27_ppGTiep>
+						<ct30_ppGTiep>-620000000</ct30_ppGTiep>
+						<ct31_ppGTiep>0</ct31_ppGTiep>
+						<ct32_ppGTiep>0</ct32_ppGTiep>
+						<ct33_ppGTiep>800000000</ct33_ppGTiep>
+						<ct34_ppGTiep>400000000</ct34_ppGTiep>
+						<ct35_ppGTiep>0</ct35_ppGTiep>
+						<ct36_ppGTiep>100000000</ct36_ppGTiep>
+						<ct40_ppGTiep>300000000</ct40_ppGTiep>
+						<ct50_ppGTiep>650000000</ct50_ppGTiep>
+						<ct60_ppGTiep>1000000000</ct60_ppGTiep>
+						<ct61_ppGTiep>0</ct61_ppGTiep>
+						<ct70_ppGTiep>1650000000</ct70_ppGTiep>
+					</PhuongPhapGTiep>
+					<NgoaiTe>
+						<ct01_nNgoai>0</ct01_nNgoai>
+						<ct02_nNgoai>0</ct02_nNgoai>
+						<ct03_nNgoai>0</ct03_nNgoai>
+						<ct04_nNgoai>0</ct04_nNgoai>
+						<ct05_nNgoai>0</ct05_nNgoai>
+						<ct06_nNgoai>0</ct06_nNgoai>
+						<ct07_nNgoai>0</ct07_nNgoai>
+						<ct08_nNgoai>0</ct08_nNgoai>
+						<ct09_nNgoai>0</ct09_nNgoai>
+						<ct10_nNgoai>0</ct10_nNgoai>
+						<ct11_nNgoai>0</ct11_nNgoai>
+						<ct12_nNgoai>0</ct12_nNgoai>
+						<ct13_nNgoai>0</ct13_nNgoai>
+						<ct14_nNgoai>0</ct14_nNgoai>
+						<ct15_nNgoai>0</ct15_nNgoai>
+						<ct16_nNgoai>0</ct16_nNgoai>
+						<ct20_nNgoai>0</ct20_nNgoai>
+						<ct21_nNgoai>0</ct21_nNgoai>
+						<ct22_nNgoai>0</ct22_nNgoai>
+						<ct23_nNgoai>0</ct23_nNgoai>
+						<ct24_nNgoai>0</ct24_nNgoai>
+						<ct25_nNgoai>0</ct25_nNgoai>
+						<ct26_nNgoai>0</ct26_nNgoai>
+						<ct27_nNgoai>0</ct27_nNgoai>
+						<ct30_nNgoai>0</ct30_nNgoai>
+						<ct31_nNgoai>0</ct31_nNgoai>
+						<ct32_nNgoai>0</ct32_nNgoai>
+						<ct33_nNgoai>0</ct33_nNgoai>
+						<ct34_nNgoai>0</ct34_nNgoai>
+						<ct35_nNgoai>0</ct35_nNgoai>
+						<ct36_nNgoai>0</ct36_nNgoai>
+						<ct40_nNgoai>0</ct40_nNgoai>
+						<ct50_nNgoai>0</ct50_nNgoai>
+						<ct60_nNgoai>0</ct60_nNgoai>
+						<ct61_nNgoai>0</ct61_nNgoai>
+						<ct70_nNgoai>0</ct70_nNgoai>
+					</NgoaiTe>
+				</LuuChuyenTienTe>
+				<PhanKy>
+					<nguoiLapBieu>Nguyễn Thị B</nguoiLapBieu>
+					<keToanTruong>Trần Văn C</keToanTruong>
+					<ngayLap>2024-12-01</ngayLap>
+					<giamDoc>Nguyễn Văn A</giamDoc>
+				</PhanKy>
+			</ThuyetMinh>
+		</CTieuTKhaiChinh>
+	</HSoKhaiThue>
+</HSoThueDTu>

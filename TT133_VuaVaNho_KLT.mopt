@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mopt:mopt xmlns:mopt="http://www.ibm.com/websphere/dtx/ui/me/mopt">
+  <mopt:info activeInputCardNumber="1" activeOutputCardNumber="1" currentCardNumber="1" currentMapNumber="2" version="12.0"/>
+  <mopt:composition checksum="4223264928">
+    <mopt:mapinfos name="TT133_VuaVaNho_KLT_1" number="1" subMapCount="0"/>
+    <mopt:mapinfos name="TT133_VuaVaNho_KLT_2" number="2" subMapCount="0"/>
+  </mopt:composition>
+  <mopt:debug/>
+  <mopt:runresults>
+    <mopt:results mapName="TT133_VuaVaNho_KLT_1"/>
+  </mopt:runresults>
+  <mopt:editor>
+    <mopt:expansions cardName="ngaynop" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="input" isOutput="false" mapName="TT133_VuaVaNho_KLT_1">
+      <mopt:path>1762:1763</mopt:path>
+      <mopt:path>1760:1762:1763</mopt:path>
+      <mopt:path>1725:1760:1762:1763</mopt:path>
+      <mopt:path>375:1725:1760:1762:1763</mopt:path>
+      <mopt:path>306:375:1725:1760:1762:1763</mopt:path>
+      <mopt:path>530:1725:1760:1762:1763</mopt:path>
+      <mopt:path>461:530:1725:1760:1762:1763</mopt:path>
+      <mopt:path>685:1725:1760:1762:1763</mopt:path>
+      <mopt:path>616:685:1725:1760:1762:1763</mopt:path>
+      <mopt:path>226:375:1725:1760:1762:1763</mopt:path>
+      <mopt:path>381:530:1725:1760:1762:1763</mopt:path>
+      <mopt:path>536:685:1725:1760:1762:1763</mopt:path>
+      <mopt:path>230:375:1725:1760:1762:1763</mopt:path>
+      <mopt:path>385:530:1725:1760:1762:1763</mopt:path>
+      <mopt:path>540:685:1725:1760:1762:1763</mopt:path>
+      <mopt:path>234:375:1725:1760:1762:1763</mopt:path>
+      <mopt:path>389:530:1725:1760:1762:1763</mopt:path>
+      <mopt:path>544:685:1725:1760:1762:1763</mopt:path>
+      <mopt:path>238:375:1725:1760:1762:1763</mopt:path>
+      <mopt:path>393:530:1725:1760:1762:1763</mopt:path>
+      <mopt:path>548:685:1725:1760:1762:1763</mopt:path>
+      <mopt:path>242:375:1725:1760:1762:1763</mopt:path>
+      <mopt:path>397:530:1725:1760:1762:1763</mopt:path>
+      <mopt:path>552:685:1725:1760:1762:1763</mopt:path>
+      <mopt:path>246:375:1725:1760:1762:1763</mopt:path>
+      <mopt:path>401:530:1725:1760:1762:1763</mopt:path>
+      <mopt:path>556:685:1725:1760:1762:1763</mopt:path>
+      <mopt:path>250:375:1725:1760:1762:1763</mopt:path>
+      <mopt:path>405:530:1725:1760:1762:1763</mopt:path>
+      <mopt:path>560:685:1725:1760:1762:1763</mopt:path>
+      <mopt:path>254:375:1725:1760:1762:1763</mopt:path>
+      <mopt:path>409:530:1725:1760:1762:1763</mopt:path>
+      <mopt:path>564:685:1725:1760:1762:1763</mopt:path>
+      <mopt:path>258:375:1725:1760:1762:1763</mopt:path>
+      <mopt:path>413:530:1725:1760:1762:1763</mopt:path>
+      <mopt:path>568:685:1725:1760:1762:1763</mopt:path>
+      <mopt:path>262:375:1725:1760:1762:1763</mopt:path>
+      <mopt:path>417:530:1725:1760:1762:1763</mopt:path>
+      <mopt:path>572:685:1725:1760:1762:1763</mopt:path>
+      <mopt:path>266:375:1725:1760:1762:1763</mopt:path>
+      <mopt:path>421:530:1725:1760:1762:1763</mopt:path>
+      <mopt:path>576:685:1725:1760:1762:1763</mopt:path>
+      <mopt:path>270:375:1725:1760:1762:1763</mopt:path>
+      <mopt:path>425:530:1725:1760:1762:1763</mopt:path>
+      <mopt:path>580:685:1725:1760:1762:1763</mopt:path>
+      <mopt:path>274:375:1725:1760:1762:1763</mopt:path>
+      <mopt:path>429:530:1725:1760:1762:1763</mopt:path>
+      <mopt:path>584:685:1725:1760:1762:1763</mopt:path>
+      <mopt:path>278:375:1725:1760:1762:1763</mopt:path>
+      <mopt:path>433:530:1725:1760:1762:1763</mopt:path>
+      <mopt:path>588:685:1725:1760:1762:1763</mopt:path>
+      <mopt:path>282:375:1725:1760:1762:1763</mopt:path>
+      <mopt:path>437:530:1725:1760:1762:1763</mopt:path>
+      <mopt:path>592:685:1725:1760:1762:1763</mopt:path>
+      <mopt:path>286:375:1725:1760:1762:1763</mopt:path>
+      <mopt:path>441:530:1725:1760:1762:1763</mopt:path>
+      <mopt:path>596:685:1725:1760:1762:1763</mopt:path>
+      <mopt:path>290:375:1725:1760:1762:1763</mopt:path>
+      <mopt:path>445:530:1725:1760:1762:1763</mopt:path>
+      <mopt:path>600:685:1725:1760:1762:1763</mopt:path>
+      <mopt:path>294:375:1725:1760:1762:1763</mopt:path>
+      <mopt:path>449:530:1725:1760:1762:1763</mopt:path>
+      <mopt:path>604:685:1725:1760:1762:1763</mopt:path>
+      <mopt:path>298:375:1725:1760:1762:1763</mopt:path>
+      <mopt:path>453:530:1725:1760:1762:1763</mopt:path>
+      <mopt:path>608:685:1725:1760:1762:1763</mopt:path>
+      <mopt:path>302:375:1725:1760:1762:1763</mopt:path>
+      <mopt:path>457:530:1725:1760:1762:1763</mopt:path>
+      <mopt:path>612:685:1725:1760:1762:1763</mopt:path>
+      <mopt:path>620:685:1725:1760:1762:1763</mopt:path>
+      <mopt:path>465:530:1725:1760:1762:1763</mopt:path>
+      <mopt:path>310:375:1725:1760:1762:1763</mopt:path>
+      <mopt:path>314:375:1725:1760:1762:1763</mopt:path>
+      <mopt:path>469:530:1725:1760:1762:1763</mopt:path>
+      <mopt:path>624:685:1725:1760:1762:1763</mopt:path>
+      <mopt:path>318:375:1725:1760:1762:1763</mopt:path>
+      <mopt:path>473:530:1725:1760:1762:1763</mopt:path>
+      <mopt:path>628:685:1725:1760:1762:1763</mopt:path>
+      <mopt:path>322:375:1725:1760:1762:1763</mopt:path>
+      <mopt:path>477:530:1725:1760:1762:1763</mopt:path>
+      <mopt:path>632:685:1725:1760:1762:1763</mopt:path>
+      <mopt:path>326:375:1725:1760:1762:1763</mopt:path>
+      <mopt:path>481:530:1725:1760:1762:1763</mopt:path>
+      <mopt:path>636:685:1725:1760:1762:1763</mopt:path>
+      <mopt:path>330:375:1725:1760:1762:1763</mopt:path>
+      <mopt:path>485:530:1725:1760:1762:1763</mopt:path>
+      <mopt:path>640:685:1725:1760:1762:1763</mopt:path>
+      <mopt:path>334:375:1725:1760:1762:1763</mopt:path>
+      <mopt:path>489:530:1725:1760:1762:1763</mopt:path>
+      <mopt:path>644:685:1725:1760:1762:1763</mopt:path>
+      <mopt:path>1724:1760:1762:1763</mopt:path>
+      <mopt:path>338:375:1725:1760:1762:1763</mopt:path>
+      <mopt:path>493:530:1725:1760:1762:1763</mopt:path>
+      <mopt:path>648:685:1725:1760:1762:1763</mopt:path>
+      <mopt:path>342:375:1725:1760:1762:1763</mopt:path>
+      <mopt:path>497:530:1725:1760:1762:1763</mopt:path>
+      <mopt:path>652:685:1725:1760:1762:1763</mopt:path>
+      <mopt:path>346:375:1725:1760:1762:1763</mopt:path>
+      <mopt:path>501:530:1725:1760:1762:1763</mopt:path>
+      <mopt:path>656:685:1725:1760:1762:1763</mopt:path>
+      <mopt:path>350:375:1725:1760:1762:1763</mopt:path>
+      <mopt:path>505:530:1725:1760:1762:1763</mopt:path>
+      <mopt:path>660:685:1725:1760:1762:1763</mopt:path>
+      <mopt:path>354:375:1725:1760:1762:1763</mopt:path>
+      <mopt:path>509:530:1725:1760:1762:1763</mopt:path>
+      <mopt:path>664:685:1725:1760:1762:1763</mopt:path>
+      <mopt:path>358:375:1725:1760:1762:1763</mopt:path>
+      <mopt:path>513:530:1725:1760:1762:1763</mopt:path>
+      <mopt:path>668:685:1725:1760:1762:1763</mopt:path>
+      <mopt:path>362:375:1725:1760:1762:1763</mopt:path>
+      <mopt:path>517:530:1725:1760:1762:1763</mopt:path>
+      <mopt:path>672:685:1725:1760:1762:1763</mopt:path>
+      <mopt:path>366:375:1725:1760:1762:1763</mopt:path>
+      <mopt:path>521:530:1725:1760:1762:1763</mopt:path>
+      <mopt:path>676:685:1725:1760:1762:1763</mopt:path>
+      <mopt:path>370:375:1725:1760:1762:1763</mopt:path>
+      <mopt:path>525:530:1725:1760:1762:1763</mopt:path>
+      <mopt:path>680:685:1725:1760:1762:1763</mopt:path>
+      <mopt:path>374:375:1725:1760:1762:1763</mopt:path>
+      <mopt:path>529:530:1725:1760:1762:1763</mopt:path>
+      <mopt:path>684:685:1725:1760:1762:1763</mopt:path>
+    </mopt:expansions>
+    <mopt:expansions cardName="user" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="ct312" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="ctTS" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="ct110" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="ct120" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="ct121" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="ct122" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="ct123" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="ct130" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="ct131" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="ct132" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="ct133" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="ct134" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="ct135" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="ct140" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="ct150" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="ct160" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="ct170" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="ct171" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="ct172" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="ct200" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="ctNV" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="ct300" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="ct311" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="ct313" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="ct314" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="ct315" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="ct316" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="ct317" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="ct318" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="ct319" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="ct320" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="ct400" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="ct411" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="ct412" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="ct413" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="ct414" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="ct415" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="ct416" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="ct417" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="ct500" mapName="TT133_VuaVaNho_KLT_1"/>
+    <mopt:expansions cardName="input" isOutput="false" mapName="TT133_VuaVaNho_KLT_2">
+      <mopt:path>1762:1763</mopt:path>
+      <mopt:path>1760:1762:1763</mopt:path>
+      <mopt:path>1726:1760:1762:1763</mopt:path>
+      <mopt:path>908:1726:1760:1762:1763</mopt:path>
+      <mopt:path>773:908:1726:1760:1762:1763</mopt:path>
+      <mopt:path>712:773:908:1726:1760:1762:1763</mopt:path>
+      <mopt:path>840:908:1726:1760:1762:1763</mopt:path>
+      <mopt:path>779:840:908:1726:1760:1762:1763</mopt:path>
+      <mopt:path>907:908:1726:1760:1762:1763</mopt:path>
+      <mopt:path>846:907:908:1726:1760:1762:1763</mopt:path>
+      <mopt:path>716:773:908:1726:1760:1762:1763</mopt:path>
+      <mopt:path>783:840:908:1726:1760:1762:1763</mopt:path>
+      <mopt:path>850:907:908:1726:1760:1762:1763</mopt:path>
+      <mopt:path>720:773:908:1726:1760:1762:1763</mopt:path>
+      <mopt:path>787:840:908:1726:1760:1762:1763</mopt:path>
+      <mopt:path>854:907:908:1726:1760:1762:1763</mopt:path>
+    </mopt:expansions>
+    <mopt:expansions cardName="ct2_01" mapName="TT133_VuaVaNho_KLT_2"/>
+    <mopt:expansions cardName="ct2_02" mapName="TT133_VuaVaNho_KLT_2"/>
+    <mopt:expansions cardName="ct2_10" mapName="TT133_VuaVaNho_KLT_2"/>
+    <mopt:mapstates name=""/>
+    <mopt:mapstates name="TT133_VuaVaNho_KLT_1">
+      <mopt:cardstates index="0" name="user" number="2" output="false" side="0"/>
+      <mopt:cardstates index="1" name="input" number="1" output="false" side="0"/>
+      <mopt:cardstates index="2" name="ngaynop" number="5" output="false" side="0"/>
+      <mopt:cardstates index="0" name="ct500" number="40" output="true" side="2"/>
+      <mopt:cardstates index="1" name="ct417" number="39" output="true" side="2"/>
+      <mopt:cardstates index="2" name="ct416" number="38" output="true" side="2"/>
+      <mopt:cardstates index="3" name="ct415" number="37" output="true" side="2"/>
+      <mopt:cardstates index="4" name="ct414" number="36" output="true" side="2"/>
+      <mopt:cardstates index="5" name="ct413" number="35" output="true" side="2"/>
+      <mopt:cardstates index="6" name="ct412" number="34" output="true" side="2"/>
+      <mopt:cardstates index="7" name="ct411" number="33" output="true" side="2"/>
+      <mopt:cardstates index="8" name="ct400" number="32" output="true" side="2"/>
+      <mopt:cardstates index="9" name="ct320" number="31" output="true" side="2"/>
+      <mopt:cardstates index="10" name="ct319" number="30" output="true" side="2"/>
+      <mopt:cardstates index="11" name="ct318" number="29" output="true" side="2"/>
+      <mopt:cardstates index="12" name="ct317" number="28" output="true" side="2"/>
+      <mopt:cardstates index="13" name="ct316" number="27" output="true" side="2"/>
+      <mopt:cardstates index="14" name="ct315" number="26" output="true" side="2"/>
+      <mopt:cardstates index="15" name="ct314" number="25" output="true" side="2"/>
+      <mopt:cardstates index="16" name="ct313" number="24" output="true" side="2"/>
+      <mopt:cardstates index="17" name="ct312" number="1" output="true" side="2"/>
+      <mopt:cardstates index="18" name="ct311" number="23" output="true" side="2"/>
+      <mopt:cardstates index="19" name="ct300" number="22" output="true" side="2"/>
+      <mopt:cardstates index="20" name="ctNV" number="21" output="true" side="2"/>
+      <mopt:cardstates index="21" name="ct200" number="20" output="true" side="2"/>
+      <mopt:cardstates index="22" name="ct172" number="19" output="true" side="2"/>
+      <mopt:cardstates index="23" name="ct171" number="18" output="true" side="2"/>
+      <mopt:cardstates index="24" name="ct170" number="17" output="true" side="2"/>
+      <mopt:cardstates index="25" name="ct160" number="16" output="true" side="2"/>
+      <mopt:cardstates index="26" name="ct150" number="15" output="true" side="2"/>
+      <mopt:cardstates index="27" name="ct140" number="14" output="true" side="2"/>
+      <mopt:cardstates index="28" name="ct135" number="13" output="true" side="2"/>
+      <mopt:cardstates index="29" name="ct134" number="12" output="true" side="2"/>
+      <mopt:cardstates index="30" name="ct133" number="11" output="true" side="2"/>
+      <mopt:cardstates index="31" name="ct132" number="10" output="true" side="2"/>
+      <mopt:cardstates index="32" name="ct131" number="9" output="true" side="2"/>
+      <mopt:cardstates index="33" name="ct130" number="8" output="true" side="2"/>
+      <mopt:cardstates index="34" name="ct123" number="7" output="true" side="2"/>
+      <mopt:cardstates index="35" name="ct122" number="6" output="true" side="2"/>
+      <mopt:cardstates index="36" name="ct121" number="5" output="true" side="2"/>
+      <mopt:cardstates index="37" name="ct120" number="4" output="true" side="2"/>
+      <mopt:cardstates index="38" name="ct110" number="3" output="true" side="2"/>
+      <mopt:cardstates index="39" name="ctTS" number="2" output="true" side="2"/>
+    </mopt:mapstates>
+    <mopt:mapstates name="TT133_VuaVaNho_KLT_2">
+      <mopt:cardstates index="0" name="input" number="1" output="false" side="0"/>
+      <mopt:cardstates index="0" name="ct2_10" number="3" output="true" side="2"/>
+      <mopt:cardstates index="1" name="ct2_02" number="2" output="true" side="2"/>
+      <mopt:cardstates index="2" name="ct2_01" number="1" output="true" side="2"/>
+    </mopt:mapstates>
+  </mopt:editor>
+</mopt:mopt>

@@ -1,0 +1,191 @@
+M115	ERROR:
+	Map: TKhai_BCTC_TT95   Output: SO_DK Column:ct132
+	Output argument of rule does not match output item sub-class:
+	=Value:ElemDecl ct132 Comp CanDoiKToan01Type:SoDauNam Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input
+
+M105	ERROR:
+	Map: TKhai_BCTC_TT95   Output: SO_DK Column:ct132
+	Rule references unknown type: Value:ElemDecl ct132 Comp CanDoiKToan01Type:SoDauNam Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input.
+
+M115	ERROR:
+	Map: TKhai_BCTC_TT95   Output: SO_CK Column:ct132
+	Output argument of rule does not match output item sub-class:
+	=Value:ElemDecl ct132 Comp CanDoiKToan01Type:SoCuoiQuy Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input
+
+M105	ERROR:
+	Map: TKhai_BCTC_TT95   Output: SO_CK Column:ct132
+	Rule references unknown type: Value:ElemDecl ct132 Comp CanDoiKToan01Type:SoCuoiQuy Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input.
+
+M115	ERROR:
+	Map: TKhai_BCTC_TT95   Output: SO_CTHUC_DK Column:ct132
+	Output argument of rule does not match output item sub-class:
+	=Value:ElemDecl ct132 Comp CanDoiKToan01Type:SoDauNam Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input
+
+M105	ERROR:
+	Map: TKhai_BCTC_TT95   Output: SO_CTHUC_DK Column:ct132
+	Rule references unknown type: Value:ElemDecl ct132 Comp CanDoiKToan01Type:SoDauNam Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input.
+
+M115	ERROR:
+	Map: TKhai_BCTC_TT95   Output: SO_CTHUC_CK Column:ct132
+	Output argument of rule does not match output item sub-class:
+	=Value:ElemDecl ct132 Comp CanDoiKToan01Type:SoCuoiQuy Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input
+
+M105	ERROR:
+	Map: TKhai_BCTC_TT95   Output: SO_CTHUC_CK Column:ct132
+	Rule references unknown type: Value:ElemDecl ct132 Comp CanDoiKToan01Type:SoCuoiQuy Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input.
+
+M115	ERROR:
+	Map: TKhai_BCTC_TT95   Output: SO_DK_VND Column:ct132
+	Output argument of rule does not match output item sub-class:
+	=Value:ElemDecl ct132 Comp CanDoiKToan01Type:SoDauNam Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input
+
+M105	ERROR:
+	Map: TKhai_BCTC_TT95   Output: SO_DK_VND Column:ct132
+	Rule references unknown type: Value:ElemDecl ct132 Comp CanDoiKToan01Type:SoDauNam Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input.
+
+M115	ERROR:
+	Map: TKhai_BCTC_TT95   Output: SO_CK_VND Column:ct132
+	Output argument of rule does not match output item sub-class:
+	=Value:ElemDecl ct132 Comp CanDoiKToan01Type:SoCuoiQuy Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input
+
+M105	ERROR:
+	Map: TKhai_BCTC_TT95   Output: SO_CK_VND Column:ct132
+	Rule references unknown type: Value:ElemDecl ct132 Comp CanDoiKToan01Type:SoCuoiQuy Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input.
+
+M115	ERROR:
+	Map: TKhai_BCTC_TT95   Output: TH_MINH Column:ct132
+	Output argument of rule does not match output item sub-class:
+	=Value:ElemDecl ct132 Comp:ElemDecl ThuyetMinh Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input
+
+M105	ERROR:
+	Map: TKhai_BCTC_TT95   Output: TH_MINH Column:ct132
+	Rule references unknown type: Value:ElemDecl ct132 Comp:ElemDecl ThuyetMinh Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input.
+
+M115	ERROR:
+	Map: TKhai_BCTC_TT95   Output: SO_DK Column:ct138
+	Output argument of rule does not match output item sub-class:
+	=Value:ElemDecl ct138 Comp CanDoiKToan01Type:SoDauNam Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input
+
+M105	ERROR:
+	Map: TKhai_BCTC_TT95   Output: SO_DK Column:ct138
+	Rule references unknown type: Value:ElemDecl ct138 Comp CanDoiKToan01Type:SoDauNam Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input.
+
+M115	ERROR:
+	Map: TKhai_BCTC_TT95   Output: SO_CK Column:ct138
+	Output argument of rule does not match output item sub-class:
+	=Value:ElemDecl ct138 Comp CanDoiKToan01Type:SoCuoiQuy Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input
+
+M105	ERROR:
+	Map: TKhai_BCTC_TT95   Output: SO_CK Column:ct138
+	Rule references unknown type: Value:ElemDecl ct138 Comp CanDoiKToan01Type:SoCuoiQuy Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input.
+
+M115	ERROR:
+	Map: TKhai_BCTC_TT95   Output: SO_CTHUC_DK Column:ct138
+	Output argument of rule does not match output item sub-class:
+	=Value:ElemDecl ct138 Comp CanDoiKToan01Type:SoDauNam Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input
+
+M105	ERROR:
+	Map: TKhai_BCTC_TT95   Output: SO_CTHUC_DK Column:ct138
+	Rule references unknown type: Value:ElemDecl ct138 Comp CanDoiKToan01Type:SoDauNam Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input.
+
+M115	ERROR:
+	Map: TKhai_BCTC_TT95   Output: SO_CTHUC_CK Column:ct138
+	Output argument of rule does not match output item sub-class:
+	=Value:ElemDecl ct138 Comp CanDoiKToan01Type:SoCuoiQuy Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input
+
+M105	ERROR:
+	Map: TKhai_BCTC_TT95   Output: SO_CTHUC_CK Column:ct138
+	Rule references unknown type: Value:ElemDecl ct138 Comp CanDoiKToan01Type:SoCuoiQuy Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input.
+
+M115	ERROR:
+	Map: TKhai_BCTC_TT95   Output: SO_DK_VND Column:ct138
+	Output argument of rule does not match output item sub-class:
+	=Value:ElemDecl ct138 Comp CanDoiKToan01Type:SoDauNam Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input
+
+M105	ERROR:
+	Map: TKhai_BCTC_TT95   Output: SO_DK_VND Column:ct138
+	Rule references unknown type: Value:ElemDecl ct138 Comp CanDoiKToan01Type:SoDauNam Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input.
+
+M115	ERROR:
+	Map: TKhai_BCTC_TT95   Output: SO_CK_VND Column:ct138
+	Output argument of rule does not match output item sub-class:
+	=Value:ElemDecl ct138 Comp CanDoiKToan01Type:SoCuoiQuy Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input
+
+M105	ERROR:
+	Map: TKhai_BCTC_TT95   Output: SO_CK_VND Column:ct138
+	Rule references unknown type: Value:ElemDecl ct138 Comp CanDoiKToan01Type:SoCuoiQuy Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input.
+
+M115	ERROR:
+	Map: TKhai_BCTC_TT95   Output: TH_MINH Column:ct138
+	Output argument of rule does not match output item sub-class:
+	=Value:ElemDecl ct138 Comp:ElemDecl ThuyetMinh Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input
+
+M105	ERROR:
+	Map: TKhai_BCTC_TT95   Output: TH_MINH Column:ct138
+	Rule references unknown type: Value:ElemDecl ct138 Comp:ElemDecl ThuyetMinh Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input.
+
+M115	ERROR:
+	Map: TKhai_BCTC_TT95   Output: SO_DK Column:ct151
+	Output argument of rule does not match output item sub-class:
+	=Value:ElemDecl ct151 Comp CanDoiKToan01Type:SoDauNam Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input
+
+M105	ERROR:
+	Map: TKhai_BCTC_TT95   Output: SO_DK Column:ct151
+	Rule references unknown type: Value:ElemDecl ct151 Comp CanDoiKToan01Type:SoDauNam Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input.
+
+M115	ERROR:
+	Map: TKhai_BCTC_TT95   Output: SO_CK Column:ct151
+	Output argument of rule does not match output item sub-class:
+	=Value:ElemDecl ct151 Comp CanDoiKToan01Type:SoCuoiQuy Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input
+
+M105	ERROR:
+	Map: TKhai_BCTC_TT95   Output: SO_CK Column:ct151
+	Rule references unknown type: Value:ElemDecl ct151 Comp CanDoiKToan01Type:SoCuoiQuy Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input.
+
+M115	ERROR:
+	Map: TKhai_BCTC_TT95   Output: SO_CTHUC_DK Column:ct151
+	Output argument of rule does not match output item sub-class:
+	=Value:ElemDecl ct151 Comp CanDoiKToan01Type:SoDauNam Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input
+
+M105	ERROR:
+	Map: TKhai_BCTC_TT95   Output: SO_CTHUC_DK Column:ct151
+	Rule references unknown type: Value:ElemDecl ct151 Comp CanDoiKToan01Type:SoDauNam Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input.
+
+M115	ERROR:
+	Map: TKhai_BCTC_TT95   Output: SO_CTHUC_CK Column:ct151
+	Output argument of rule does not match output item sub-class:
+	=Value:ElemDecl ct151 Comp CanDoiKToan01Type:SoCuoiQuy Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input
+
+M105	ERROR:
+	Map: TKhai_BCTC_TT95   Output: SO_CTHUC_CK Column:ct151
+	Rule references unknown type: Value:ElemDecl ct151 Comp CanDoiKToan01Type:SoCuoiQuy Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input.
+
+M115	ERROR:
+	Map: TKhai_BCTC_TT95   Output: SO_DK_VND Column:ct151
+	Output argument of rule does not match output item sub-class:
+	=Value:ElemDecl ct151 Comp CanDoiKToan01Type:SoDauNam Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input
+
+M105	ERROR:
+	Map: TKhai_BCTC_TT95   Output: SO_DK_VND Column:ct151
+	Rule references unknown type: Value:ElemDecl ct151 Comp CanDoiKToan01Type:SoDauNam Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input.
+
+M115	ERROR:
+	Map: TKhai_BCTC_TT95   Output: SO_CK_VND Column:ct151
+	Output argument of rule does not match output item sub-class:
+	=Value:ElemDecl ct151 Comp CanDoiKToan01Type:SoCuoiQuy Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input
+
+M105	ERROR:
+	Map: TKhai_BCTC_TT95   Output: SO_CK_VND Column:ct151
+	Rule references unknown type: Value:ElemDecl ct151 Comp CanDoiKToan01Type:SoCuoiQuy Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input.
+
+M115	ERROR:
+	Map: TKhai_BCTC_TT95   Output: TH_MINH Column:ct151
+	Output argument of rule does not match output item sub-class:
+	=Value:ElemDecl ct151 Comp:ElemDecl ThuyetMinh Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input
+
+M105	ERROR:
+	Map: TKhai_BCTC_TT95   Output: TH_MINH Column:ct151
+	Rule references unknown type: Value:ElemDecl ct151 Comp:ElemDecl ThuyetMinh Comp CTieuTKhaiChinhType:CTieuTKhaiChinh Comp HSoKhaiThueType Type:ElemDecl HSoKhaiThue Comp:ElemDecl HSoThueDTu Element:input.
+
+
+Total errors: 42.   Total warnings: 0.

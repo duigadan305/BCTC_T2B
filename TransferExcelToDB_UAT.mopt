@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mopt:mopt xmlns:mopt="http://www.ibm.com/websphere/dtx/ui/me/mopt">
+  <mopt:info activeInputCardNumber="0" activeOutputCardNumber="0" currentCardNumber="0" currentMapNumber="1" version="12.0"/>
+  <mopt:composition checksum="1">
+    <mopt:mapinfos name="TransferExcelToDB_UAT" number="1" subMapCount="0"/>
+  </mopt:composition>
+  <mopt:debug/>
+  <mopt:runresults/>
+  <mopt:editor>
+    <mopt:expansions cardName="DVVC_THONGTINCHITIET" mapName="TransferExcelToDB_UAT"/>
+    <mopt:mapstates name=""/>
+    <mopt:mapstates name="TransferExcelToDB_UAT.mms">
+      <mopt:cardstates index="0" name="DVVC_THONGTINCHITIET" number="7" output="true" side="2"/>
+      <mopt:cardstates index="1" name="DVVC_THONGTINCHUNG" number="6" output="true" side="2"/>
+      <mopt:cardstates index="2" name="ValidTTChung" number="5" output="true" side="2"/>
+      <mopt:cardstates index="3" name="Insert_InfoTCM" number="4" output="true" side="2"/>
+      <mopt:cardstates index="4" name="T2B_DSACH_TKHAI" number="3" output="true" side="2"/>
+      <mopt:cardstates index="5" name="TTChungValue" number="2" output="true" side="2"/>
+      <mopt:cardstates index="6" name="Valid" number="1" output="true" side="2"/>
+    </mopt:mapstates>
+    <mopt:mapstates name="TransferExcelToDB_UAT">
+      <mopt:cardstates index="0" name="Valid" number="1" output="true" side="2"/>
+    </mopt:mapstates>
+  </mopt:editor>
+</mopt:mopt>

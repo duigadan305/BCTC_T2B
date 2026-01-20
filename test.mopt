@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mopt:mopt xmlns:mopt="http://www.ibm.com/websphere/dtx/ui/me/mopt">
+  <mopt:info activeInputCardNumber="0" activeOutputCardNumber="0" currentCardNumber="0" currentMapNumber="1" version="12.0"/>
+  <mopt:composition checksum="3152577702">
+    <mopt:mapinfos name="NewMap1" number="1" subMapCount="0"/>
+  </mopt:composition>
+  <mopt:debug/>
+  <mopt:runresults>
+    <mopt:results mapName="NewMap1"/>
+  </mopt:runresults>
+  <mopt:editor>
+    <mopt:expansions cardName="input1" mapName="test"/>
+    <mopt:expansions cardName="input" isOutput="false" mapName="NewMap1">
+      <mopt:path>2635:2636</mopt:path>
+      <mopt:path>2633:2635:2636</mopt:path>
+      <mopt:path>2599:2633:2635:2636</mopt:path>
+    </mopt:expansions>
+    <mopt:expansions cardName="T2B_BCTC_SL_BO_BC" mapName="NewMap1"/>
+    <mopt:expansions cardName="T2B_BCTC_SL_BO_BC_1" mapName="NewMap1"/>
+    <mopt:expansions cardName="T2B_BCTC_SL_CTBC" mapName="NewMap1"/>
+    <mopt:expansions cardName="B.VIII.1.c" mapName="NewMap1"/>
+    <mopt:expansions cardName="B" mapName="NewMap1"/>
+    <mopt:expansions cardName="B.I" mapName="NewMap1"/>
+    <mopt:expansions cardName="B.II" mapName="NewMap1"/>
+    <mopt:expansions cardName="B.II.1" mapName="NewMap1"/>
+    <mopt:expansions cardName="B.II.2" mapName="NewMap1"/>
+    <mopt:expansions cardName="input_1" mapName="NewMap1"/>
+    <mopt:expansions cardName="ct618" mapName="NewMap1"/>
+    <mopt:expansions cardName="ngaynop" mapName="NewMap1"/>
+    <mopt:expansions cardName="ct100" isOutput="true" mapName="NewMap1">
+      <mopt:path>SYNC_STATUS SizedGroup:ct100</mopt:path>
+    </mopt:expansions>
+    <mopt:mapstates name=""/>
+    <mopt:mapstates name="test">
+      <mopt:cardstates index="0" name="input1" number="1" output="true" side="2"/>
+    </mopt:mapstates>
+    <mopt:mapstates name="NewMap1">
+      <mopt:cardstates index="0" name="ngaynop" number="5" output="false" side="0"/>
+      <mopt:cardstates index="0" name="ct100" number="1" output="true" side="2"/>
+    </mopt:mapstates>
+  </mopt:editor>
+</mopt:mopt>
